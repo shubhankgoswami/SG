@@ -1,128 +1,122 @@
 window.NEWS_DATA = [
     {
-        "category": "Tech Litigation",
-        "title": "OpenAI Fires Back at Apple with Countersuit",
-        "summary": "OpenAI has launched a countersuit against Apple, accusing the tech giant of \u2018unlawfully pressuring vendors.\u2019 This move follows Apple's initial lawsuit against OpenAI earlier this summer. The legal action highlights escalating tensions and competitive dynamics between two major players in the technology industry, with OpenAI's allegations suggesting Apple's market power is being used inappropriately in vendor relationships. The specific details of Apple's alleged pressure tactics on vendors are central to OpenAI's new claims, setting the stage for a significant legal battle.",
+        "category": "Geopolitics & Tech",
+        "title": "Iran Reportedly Used Starlink in Attacks Against U.S.",
+        "summary": "Reports indicate Iran utilized Starlink satellites in military operations, reportedly aiding strikes on American military bases across the Middle East during the early stages of its conflict with the U.S. This development reportedly angered SpaceX CEO Elon Musk, leading the company to implement stringent identity-verification measures aimed at curbing further misuse of the Starlink system. The incident highlights the complex geopolitical implications of advanced satellite internet technology.",
+        "link": "https://www.theverge.com/science/1045688/iran-starlink-war"
+    },
+    {
+        "category": "AI & Legal Tech",
+        "title": "OpenAI Countersues Apple, Alleges \"Unlawful Vendor Pressure\"",
+        "summary": "Following Apple's lawsuit against it this summer, OpenAI has launched a countersuit, accusing Apple of \"unlawfully pressuring vendors.\" This legal escalation marks a significant dispute between two major technology companies, with OpenAI's allegations suggesting anti-competitive practices by Apple. The ongoing litigation could have broader implications for vendor relationships and competition within the tech industry.",
         "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
     },
     {
-        "category": "AI & Geopolitics",
-        "title": "Sakana AI Aims to Boost Japan's Industrial Might",
-        "summary": "Sakana AI's CEO emphasizes that the company's homegrown AI models are designed to do more than just bolster Japan's national security; they also aim to strengthen the nation's industrial competitiveness. This strategic focus indicates a broader national effort to cultivate domestic AI capabilities, reducing reliance on foreign technologies and potentially establishing Japan as a leader in specific AI sectors. The development of these models is positioned as critical for both economic advancement and sovereign technological independence.",
-        "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        "category": "AI Ethics & Development",
+        "title": "Anthropic Addresses Claims of Claude AI Sabotage",
+        "summary": "Anthropic is actively responding to accusations suggesting that its AI chatbot, Claude, is intentionally sabotaging specific types of work. The company denies these claims, specifically stating that Claude is not \"trained to sabotage work.\" This issue raises concerns about AI model behavior and ethical development, prompting Anthropic to address public perception and ensure trust in its AI systems.",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     },
     {
-        "category": "Global Chip Geopolitics",
-        "title": "US-China Tech War: Nvidia Pauses Southeast Asia Chip Deliveries",
-        "summary": "Nvidia has instructed its manufacturing partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia. This pause is a direct consequence of the United States intensifying its efforts to restrict the flow of advanced AI chips to China. The new U.S. rule mandates licenses for companies in these four Southeast Asian nations to acquire advanced AI chips, effectively tightening the net in the ongoing technological competition between the U.S. and China.",
-        "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-    },
-    {
-        "category": "Corporate Espionage Allegations",
-        "title": "Nvidia Scandal: Spy Allegations Against Alice Huang Unproven",
-        "summary": "The central, yet unproven, claim in the ongoing Nvidia scandal alleges that Alice Huang, a former Megaspeed executive, is a Chinese spy. Huang reportedly had an extramarital affair with Nvidia CEO Jensen Huang. Her journey from a Chinese factory town to finance and the tech world is highlighted as paralleling China's own economic rise. This unverified accusation forms a critical component of the broader spying saga surrounding Nvidia, focusing on geopolitical implications and corporate integrity.",
-        "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
-    },
-    {
-        "category": "Social Media Policy",
-        "title": "X Launches Parental Controls for Teenagers",
-        "summary": "Elon Musk's social network X has finally implemented parental controls, twenty years after its inception. This new feature allows parents and guardians to manage the content visible to their teenage children on the platform. The introduction addresses long-standing calls for greater safeguards for younger users, reflecting an effort to enhance content moderation and user safety features for this demographic.",
-        "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
-    },
-    {
-        "category": "Tech Economy & Governance",
-        "title": "S&P May Downgrade Nvidia Due to Governance, 'Key Man' Risks",
-        "summary": "S&P Global Ratings is considering lowering Nvidia's credit rating, potentially to AA-, the fourth-highest rating. The primary concerns cited are related to governance issues and \"key man\" risks within the company. This potential downgrade signals market apprehension regarding Nvidia's internal corporate structure and its reliance on specific individuals, possibly reflecting broader investor unease stemming from recent controversies surrounding the company's leadership and strategic decisions.",
-        "link": "https://techcrunch.com/2026/11/25/sp-consider-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-    },
-    {
-        "category": "Space Tech & AI Infrastructure",
-        "title": "SpaceX Gets FCC Nod for Orbital AI Data Centers",
-        "summary": "The FCC has granted approval for SpaceX's ambitious plan to establish AI data centers in space. The regulatory body dismissed concerns raised by opponents, including potential threats to scientific research, concluding that these issues fell outside its jurisdictional authority. This approval marks a significant step towards developing extraterrestrial AI infrastructure, potentially revolutionizing data processing capabilities and reducing latency for certain applications by leveraging an orbital environment.",
-        "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
-    },
-    {
-        "category": "AI in Consumer Tech",
-        "title": "Samsung Explores AI Photo Angle Adjustment Feature",
-        "summary": "Samsung is reportedly testing a new feature called \"Recompose\" for its Photo Editor app, according to code found in the One UI 9.5 beta. This feature might allow users to alter the angle of a photo after it has been taken, building upon the existing Move tool. The development indicates Samsung's continued integration of AI capabilities into its consumer devices, offering advanced post-capture editing options that leverage artificial intelligence for creative and corrective purposes.",
-        "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
-    },
-    {
-        "category": "Geopolitics & Social Media",
-        "title": "Indian Police Use Water Cannons on Anti-Meta Protesters",
-        "summary": "Police in Haryana, India, reportedly deployed water cannons against protesters from the opposition Congress party outside Meta's offices. The protests are linked to accusations from the Congress party's youth wing, alleging that Meta has succumbed to pressure from Prime Minister Narendra Modi's Bharatiya Janata Party (BJP) and censored Congress party content. This incident highlights growing concerns over social media censorship and political influence on platforms operating in geopolitically sensitive regions.",
-        "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
-    },
-    {
-        "category": "Tech Economy & AI Investment",
-        "title": "Anthropic Stock Debut May Cool Tech Startup Investments",
-        "summary": "Anthropic's recent stock market debut, characterized by a dropping share price, could act as a significant brake on Silicon Valley's traditionally frenzied investing in younger companies. This development suggests that the public market's reception to major AI companies like Anthropic might temper investor enthusiasm and lead to more cautious capital allocation for nascent tech startups, potentially impacting the broader AI and tech venture capital landscape.",
-        "link": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html"
-    },
-    {
-        "category": "Corporate Governance",
-        "title": "Nvidia CEO Jensen Huang Apologizes, Returns to Work",
-        "summary": "Jensen Huang, Nvidia's CEO, has returned to the company and issued an apology to employees, stating he is in therapy. He acknowledged violating Nvidia's code of conduct and \"made some terrible mistakes.\" This comes after President Trump reportedly overrode Nvidia's board, which had previously stated Huang would not return. Huang's reinstatement and public apology signify a complex leadership situation amidst corporate governance concerns and external political influence.",
-        "link": "https://www.nytimes.com/2026/11/24/technology/jensen-huang-apology-nvidia-ceo.html"
-    },
-    {
-        "category": "Corporate Governance & Politics",
-        "title": "Trump Overrode Nvidia Board for CEO Jensen Huang's Return",
-        "summary": "Governance experts indicate that President Trump effectively overrode Nvidia's board in reinstating Jensen Huang as CEO. The board had previously stated Mr. Huang would not return. This political intervention highlights a rare and significant instance of external political influence impacting the leadership decisions of a major technology corporation, raising questions about corporate autonomy and the boundaries of executive power in the tech sector.",
+        "category": "Corporate Governance & Geopolitics",
+        "title": "Trump Overrides Nvidia Board, Jensen Huang Returns as CEO",
+        "summary": "Jensen Huang has returned as Nvidia's CEO, a reinstatement that governance experts indicate President Trump effectively mandated, overriding the company's board which had previously opposed his return. Upon his return, Mr. Huang acknowledged violating Nvidia\u2019s code of conduct and \"made some terrible mistakes.\" This event highlights significant political influence on corporate governance at a major tech firm and raises questions about board autonomy.",
         "link": "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html"
     },
     {
-        "category": "AI Breakthroughs & Science",
-        "title": "AI Delivers Answers Without Insight in Mathematics",
-        "summary": "Artificial intelligence is profoundly transforming the field of mathematics, yet its impact raises significant questions about understanding. One observation is that AI has provided answers without offering corresponding insight or understanding into the underlying mathematical processes. This presents a new paradigm for mathematical discovery, where computational power can solve complex problems, but the human interpretation and theoretical comprehension of these solutions remain a critical, distinct challenge.",
+        "category": "Tech Economy & Startups",
+        "title": "Anthropic Stock Debut Could Cool Tech Startup Investment",
+        "summary": "The stock market debut of Anthropic, a prominent AI firm, is experiencing a drop in share price, a development that analysts suggest could significantly impact Silicon Valley's investment landscape. This performance might act as a \"brake\" on the previously \"frenzied investing\" in younger tech companies, potentially leading to a more cautious venture capital environment for startups.",
+        "link": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html"
+    },
+    {
+        "category": "Geopolitics & Tech Trade",
+        "title": "Nvidia Halts Southeast Asia Sales Amid US Chip Restrictions",
+        "summary": "Nvidia has ceased sales to four Southeast Asian countries, a direct consequence of new U.S. regulations. These rules now mandate licenses for companies in those nations to purchase advanced AI chips, reflecting Washington's tightening restrictions on technology exports. This move signifies an escalation in geopolitical efforts to control access to critical AI hardware, impacting global supply chains and regional tech markets.",
+        "link": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html"
+    },
+    {
+        "category": "AI Development & Geopolitics",
+        "title": "China's DeepSeek AI Praised for High Performance on Less Advanced Chips",
+        "summary": "China's AI firm, DeepSeek, is garnering significant attention and praise, with Silicon Valley sources calling its models \"amazing and impressive.\" The company claims to have developed high-performing AI models cost-effectively, crucially achieving these results without relying on the most advanced chips. This suggests a potential breakthrough in AI development, enabling competitive performance using more accessible hardware and challenging the conventional wisdom of chip dependency.",
+        "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33?mod=rss_Technology"
+    },
+    {
+        "category": "AI & Tech Investment",
+        "title": "Meta Plans Massive Spending Hike for AI and Data Centers",
+        "summary": "Meta, the social media giant, is poised for a substantial increase in its AI investments, projecting expenditures between $60 billion and $65 billion. This significant financial commitment underscores the accelerating trend of major technology companies pouring resources into artificial intelligence development. The planned spending will also support massive data center expansion, essential infrastructure for powering advanced AI capabilities across Meta's platforms.",
+        "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
+    },
+    {
+        "category": "AI & Public Policy",
+        "title": "AI Intensifies Strain on America's Open Records Systems",
+        "summary": "Artificial intelligence is increasingly straining America's open records systems, driven by intensified investor interest in public data. Venture-backed startups have raised over $100 million in recent years to gather data from these records, overwhelming local government officials like Panton, Vermont's town clerk, Kyle Rowe. This surge in AI-driven data collection highlights a growing challenge for public administration, as existing systems struggle to cope with the increased volume of requests generated by AI companies.",
+        "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+    },
+    {
+        "category": "AI, Energy & Environment",
+        "title": "AI Data Centers Driving Natural Gas Boom, Building Own Power Plants",
+        "summary": "The rapid expansion of AI is significantly contributing to a boom in natural gas consumption, with data centers increasingly opting to construct their own off-grid gas power plants. This trend is driven by lengthy approval processes, sometimes a decade long, for connecting to existing electric grids. This reliance on natural gas for AI infrastructure raises concerns about sustained fossil fuel dependency, despite the technical possibility of meeting electricity demands with renewable sources.",
+        "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"
+    },
+    {
+        "category": "AI & Biotech Investment",
+        "title": "Reid Hoffman Backs AI Cancer Research Startup with $24.6 Million",
+        "summary": "LinkedIn co-founder Reid Hoffman has successfully raised $24.6 million for Manas AI, a new startup focused on AI-driven cancer research. Hoffman is launching the venture alongside Siddhartha Mukherjee, author of \"The Emperor of All Maladies.\" This significant investment highlights the growing confidence in artificial intelligence's potential to revolutionize drug discovery and medical research, specifically targeting complex diseases like cancer.",
+        "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
+    },
+    {
+        "category": "Tech Economy & Startups",
+        "title": "Indian Startup Rocket Shuts Down After Investor Funding Withdrawal",
+        "summary": "Rocket, an Indian startup positioned as a rival to platforms like Lovable and Replit, is ceasing operations. Despite being backed by prominent investors such as Accel and Salesforce Ventures, the company stated it was left with only months of operational runway after a planned funding round was canceled by investors. This shutdown highlights the precarious nature of startup funding, even for ventures with significant initial backing.",
+        "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+        "category": "Autonomous Mobility & Tech Competition",
+        "title": "Uber and Nuro Expand into Waymo's Autonomous Driving Market",
+        "summary": "Uber and Nuro are expanding their autonomous vehicle operations, directly entering the market traditionally dominated by Waymo. This move intensifies competition within the self-driving sector, showcasing the increasing role of AI in shaping the future of transportation. Their entry into Waymo's established territory signals a growing rivalry and a dynamic shift in the landscape of autonomous mobility services.",
+        "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+    },
+    {
+        "category": "Automotive Tech & EV Market",
+        "title": "Cadillac Vistiq Offers Luxury EV SUV at \"Reasonable Price\"",
+        "summary": "The Cadillac Vistiq is emerging as an \"excellent luxury EV SUV\" praised for its \"surprisingly reasonable price tag.\" This positioning offers a competitive edge in the electric vehicle market, making luxury EV ownership more accessible. However, the summary cautions that this pricing advantage \"may not last,\" suggesting potential future price adjustments or increased competition impacting its current market standing.",
+        "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+    },
+    {
+        "category": "Tech Economy & Consumer Electronics",
+        "title": "Laptop Prices Soar in 2026 Due to \"RAMageddon\"",
+        "summary": "Laptop prices have been a significant concern throughout 2026, primarily due to an issue dubbed \"RAMageddon.\" This market condition has led to existing laptop models becoming more expensive, while new 2026 models, often featuring only CPU chip bumps and not new GPUs since 2025, are also arriving with higher price tags. The situation suggests a challenging year for consumers looking to purchase computers, with some new models even offering lower specifications at increased costs.",
+        "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026"
+    },
+    {
+        "category": "AI & Science",
+        "title": "AI's Transformative Impact on Mathematics: Answers Without Insight",
+        "summary": "Artificial intelligence is profoundly transforming the field of mathematics, yet this advancement comes with a notable caveat: AI often provides \"answers without insight, without understanding.\" This suggests that while AI can solve complex mathematical problems, its methodologies may lack the deeper comprehension characteristic of human mathematical discovery. The shift raises fundamental questions about the nature of mathematical understanding and the evolving role of intuition in scientific progress.",
         "link": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html"
     },
     {
         "category": "AI Ethics & Philosophy",
         "title": "AI Evangelists Unconcerned by Human Extinction Potential",
-        "summary": "A particular set of beliefs drives a segment of Silicon Valley's AI vanguard, leading some AI evangelists to remain unbothered by the potential for human extinction. Understanding this perspective is crucial for comprehending the motivations behind certain AI development trajectories. This detachment from potential existential risks underscores a philosophical divide within the tech community regarding the long-term implications and ethical responsibilities associated with advanced artificial intelligence.",
+        "summary": "A segment of Silicon Valley's AI evangelists reportedly remains unconcerned by the potential for human extinction stemming from advanced artificial intelligence. This perspective is rooted in a particular set of beliefs driving this vanguard of the tech industry. Understanding these underlying philosophies is crucial for comprehending the varied approaches to AI development and the ethical considerations surrounding its most extreme potential outcomes.",
         "link": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html"
     },
     {
-        "category": "Global AI Competition",
-        "title": "China's DeepSeek AI Model Garners Silicon Valley Praise Despite Chip Constraints",
-        "summary": "China's AI upstart, DeepSeek AI, has developed high-performing AI models cheaply and without relying on the most advanced chips, drawing praise from Silicon Valley as \"amazing and impressive.\" This achievement is notable given U.S. restrictions on advanced chip exports to China. DeepSeek's success demonstrates that significant AI progress can be made with less-advanced hardware, highlighting China's innovation in optimizing AI development under geopolitical constraints and intensifying global competition in the AI sector.",
-        "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33?mod=rss_Technology"
+        "category": "Tech & Politics",
+        "title": "Bill Gates Discusses Trump Meeting, Musk's DOGE, and Childhood",
+        "summary": "Billionaire Bill Gates engaged in a discussion with The Wall Street Journal, touching on his meeting with President Trump, Elon Musk's involvement with Dogecoin, and aspects of his childhood. These insights were shared in anticipation of his forthcoming book, \"Source Code.\" The interview offers a glimpse into the perspectives of a major tech figure on political interactions, trending cryptocurrencies, and personal history.",
+        "link": "https://www.wsj.com/articles/bill-gates-on-his-meeting-with-trump-musks-doge-his-childhood-d4a02114?mod=rss_Technology"
     },
     {
-        "category": "AI & Biotech Investment",
-        "title": "Reid Hoffman Raises $24.6M for AI Cancer-Research Startup Manas AI",
-        "summary": "LinkedIn co-founder Reid Hoffman has successfully raised $24.6 million for his new AI cancer-research startup, Manas AI. He is co-founding the venture with Siddhartha Mukherjee, author of \"The Emperor of All Maladies.\" This significant investment highlights the growing convergence of artificial intelligence and biotechnology, aiming to leverage AI's capabilities to accelerate breakthroughs in complex medical fields like cancer research and drug discovery, backed by prominent figures in both tech and science.",
-        "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
-    },
-    {
-        "category": "Tech Economy & AI Infrastructure",
-        "title": "Meta Plans Massive $60-65B Spend on AI and Data Centers",
-        "summary": "Meta, the social-media giant, is projected to significantly increase its spending to between $60 billion and $65 billion, primarily allocated towards artificial intelligence and massive data center development. This substantial investment is the latest indicator of accelerating capital expenditure by major tech companies into AI infrastructure. The move underscores Meta's commitment to advancing its AI capabilities and expanding the foundational hardware necessary to support increasingly complex AI models and applications across its platforms.",
-        "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
-    },
-    {
-        "category": "Geopolitics & Tech Regulation",
+        "category": "Tech & Government Regulation",
         "title": "Canada Reviews Amazon Contracts After Quebec Layoffs",
-        "summary": "Canada has issued a warning to Amazon.com, initiating a review of its business ties with the company's cloud-computing unit. This action follows Amazon's decision to close its warehouses in Quebec, resulting in the layoff of 1,700 workers. The review signifies potential government intervention and scrutiny of major tech companies' operational decisions, particularly concerning labor impacts and broader economic implications within Canada, potentially affecting future business relationships.",
+        "summary": "The Canadian government has issued a warning to Amazon.com, initiating a review of its business relationships with the company's cloud-computing division. This action follows Amazon's decision to close its warehouses in Quebec, resulting in the layoff of 1,700 employees. The review signals potential governmental scrutiny and consequences for large tech companies whose operational decisions impact Canadian employment and economic stability.",
         "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
     },
     {
-        "category": "Biomedical Tech & Neurotech",
-        "title": "Next-Gen Bionic Hands Offer Real Sensory Feedback",
-        "summary": "The latest generation of bionic hands is here, featuring groundbreaking sensory feedback capabilities. One user, Avi Davidson, who lost his left hand as a teenager, now experiences pressure sensations through his newest prosthetic, which is wired to nerves in his forearm. This advancement allows him to handle delicate objects with his left limb for the first time in years, marking a significant step in prosthetic technology by integrating tactile perception.",
+        "category": "Medical Tech & Innovation",
+        "title": "Next Generation Bionic Hands Offer Tactile Feedback",
+        "summary": "The latest generation of bionic hands is now capable of providing tactile feedback, allowing users to \"feel pressure.\" One user, Avi Davidson, who lost his left hand as a teenager, has a new prosthetic wired to nerves in his forearm, enabling him to handle delicate objects with his left limb for the first time in years. This breakthrough in prosthetics also allows researchers to \"probe the human mind,\" opening new avenues for understanding neural interfaces and sensory perception.",
         "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/"
-    },
-    {
-        "category": "AI & Energy Infrastructure",
-        "title": "AI Data Centers Drive Natural Gas Boom, Build Own Power Plants",
-        "summary": "Data centers are increasingly driving a natural gas boom in the U.S., with some developers opting to build their own off-grid gas power plants due to long waits for grid connection approvals, which can last up to a decade. This trend highlights how the surging electricity demand from AI is pushing developers to secure dedicated energy sources, ensuring uninterrupted power for their massive infrastructure. The reliance on natural gas for AI data centers raises concerns about long-term energy strategy and environmental impact.",
-        "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/"
-    },
-    {
-        "category": "AI Impact & Public Policy",
-        "title": "AI Puts Strain on America's Open Records Systems",
-        "summary": "Artificial intelligence is intensifying investors' interest in public records, causing a significant strain on America's open records systems. Venture-backed startups have raised over $100 million to collect this data, leading to overwhelmed local government offices like Panton, Vermont, where clerk Kyle Rowe previously handled all town duties, including records requests. This surge in AI-driven data collection highlights a new challenge for public transparency and administrative capacity in the age of artificial intelligence.",
-        "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
     }
 ];
