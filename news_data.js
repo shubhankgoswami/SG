@@ -1,122 +1,122 @@
 window.NEWS_DATA = [
     {
-        "category": "Cybersecurity Incident",
-        "title": "Allstate's Prolonged Tech Outage Persists",
-        "summary": "Allstate is facing a second week of a technology outage, with some systems beginning to come back online. The insurer has not publicly disclosed the cause of the disruption. Employees have reportedly resorted to using platforms like Reddit to seek technical support, highlighting the severity and ongoing impact of the incident on the company's operations. The lack of an official explanation has left internal and external stakeholders seeking answers amidst the prolonged downtime.",
-        "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+        "category": "Venture Capital",
+        "title": "Europe\u2019s Planet A Pivots Beyond Climate Tech with $215M Fund",
+        "summary": "Planet A is expanding its scope beyond climate-specific investments. Armed with a new, larger fund totaling $215 million, the European firm plans to invest in early-stage startups developing technologies that benefit both society and the planet, signaling a strategic evolution in its investment thesis.",
+        "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
     },
     {
-        "category": "AI Policy & Regulation",
-        "title": "OpenAI Leaders Back AI Pacing, Lack Specifics",
-        "summary": "Following Anthropic's Dario Amodei's proposal for AI pacing laws, OpenAI's Sam Altman and Greg Brockman have also called for limits on superintelligence development. While aligning on the need for caution, OpenAI's leaders did not propose a specific government role or enforcement mechanisms for these limits. This move signifies a growing consensus among major AI developers regarding the necessity of managing the development speed of advanced AI, albeit with differing views on implementation.",
-        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        "category": "Space Tech",
+        "title": "SpaceX Plans Massive Annual Satellite Chip Investments",
+        "summary": "SpaceX and Nvidia have detailed the chip configuration for Elon Musk\u2019s upcoming Starmind constellation. According to recent reports, SpaceX is planning to launch $19 billion worth of chips into space annually to support the ambitious orbital data network.",
+        "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-in-space-every-year/"
     },
     {
-        "category": "Corporate Governance & Geopolitics",
-        "title": "Nvidia Responds to Crisis with Board Shake-Up and Tighter Chip Controls",
-        "summary": "Nvidia is reportedly planning \"sweeping changes\" to its board following the crisis involving CEO Jensen Huang and Alice Huang, accused of being a Chinese spy. Jensen Huang has apologized to employees for violating the code of conduct, returning to his role despite initial board opposition, reportedly due to President Trump's intervention. Concurrently, Nvidia is tightening chip controls by hiring a chief compliance officer and mandating tracking for overseas buyers to combat smuggling and diversion, underscoring significant corporate governance and geopolitical shifts.",
-        "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+        "category": "Data Privacy",
+        "title": "State Attorneys General Attempt to Block Character.AI Data Sale",
+        "summary": "Forty-two state attorneys general are moving to block bankrupt Character.AI from selling its user data for $10 million to an anonymous bidder. Officials argue that the unnamed buyer would not be legally bound to honor the defunct chatbot's original privacy policy.",
+        "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
     },
     {
-        "category": "AI Capabilities",
-        "title": "OpenAI Model Unravels 1808 Historical Mystery",
-        "summary": "OpenAI's latest artificial intelligence model successfully identified the obscure French nobleman responsible for an anonymous 1808 sketchbook. This demonstration highlights the advanced capabilities of AI in historical research and analysis, potentially unlocking new approaches to unsolved mysteries. The article frames this achievement not just as a breakthrough but also as a \"warning for the future,\" suggesting implications about AI's profound and potentially unforeseen impacts on various fields.",
-        "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+        "category": "Energy Policy",
+        "title": "Congress Passes Sweeping Infrastructure Bill to Accelerate Power Projects",
+        "summary": "The House has cleared the Bipartisan American Affordability and Jobs Act (BAAJA), a sweeping infrastructure bill designed to overhaul how the U.S. builds energy infrastructure. President Donald Trump is expected to sign the legislation, which aims to fast-track power projects\u2014including those supporting energy-hungry AI data centers\u2014while curbing rising utility bills.",
+        "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
     },
     {
-        "category": "Tech Economy & Labor",
-        "title": "Automattic Announces More Layoffs in November",
-        "summary": "Automattic, the company behind WordPress.com, has reportedly conducted further layoffs in November, impacting over 30 employees. This follows an earlier round of job cuts in October, indicating ongoing challenges for the company. The continued reductions signal a period of restructuring or economic strain within Automattic, affecting a significant number of its workforce.",
-        "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+        "category": "AI Infrastructure",
+        "title": "Google Introduces Separate Opt-Out Setting for AI Training",
+        "summary": "Google is rolling out a new setting that allows users to block its AI models from training on their personal activity without requiring them to disable their search history. This update reverses an earlier policy change that forced users to turn off 'Search Services History' to prevent AI model training.",
+        "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
     },
     {
-        "category": "Cybersecurity & AI Governance",
-        "title": "UK Pensions Department Suffers AI-Enabled Cyberattack",
-        "summary": "British Prime Minister Andy Burnham informed lawmakers that the cyberattack targeting the U.K. welfare department was an \"AI-enabled\" incident. He described the breach as a \"serious incident,\" emphasizing the advanced nature of the threat. This disclosure marks a significant development in cybersecurity, highlighting the increasing role of artificial intelligence in orchestrating or assisting malicious digital attacks against critical government infrastructure, raising concerns about national security and AI misuse.",
-        "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+        "category": "Cybersecurity",
+        "title": "Anthropic Clarifies Cryptography Research After Global Speculation",
+        "summary": "Following days of intense rumor regarding an alleged breakthrough that could break internet encryption, Anthropic published new findings regarding algorithms securing data against quantum attacks. Security and AI researchers expressed relief as the company clarified that the development represents a theoretical advancement rather than an immediate end to encryption standards.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
     },
     {
-        "category": "AI Breakthroughs & Science",
-        "title": "AI Unlocks New Chemistry, Points to 'Alien Science'",
-        "summary": "Google and Molecule.one have leveraged artificial intelligence to discover a commercially relevant chemical reaction. This achievement demonstrates the transformative potential of automated laboratories, suggesting they could revolutionize diverse fields from drug discovery to materials science. The breakthrough indicates a shift towards \"alien science,\" where AI-driven processes lead to discoveries that might not be easily attainable through traditional human-centric scientific methods, pushing the boundaries of what is possible in chemical research.",
-        "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+        "category": "Search Tech",
+        "title": "Google Reportedly Plans to Transform Search Into Personal Knowledge Agent",
+        "summary": "According to an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid aims to fundamentally shift the perception of Google Search. The company reportedly plans to turn Search into a personal knowledge agent capable of understanding individual user interests and executing actions on their behalf.",
+        "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
     },
     {
-        "category": "AI Ethics & Policy",
-        "title": "Google Reverses Controversial AI Training Policy Amid Criticism",
-        "summary": "Google has reversed a controversial artificial intelligence training policy after facing significant criticism from consumer advocates and an investigation by a law firm. The reversal indicates a response to public and legal pressure regarding its practices for training AI models. This development highlights the growing scrutiny over how tech giants collect and utilize data for AI, underscoring the increasing importance of ethical considerations and public perception in AI development and policy-making.",
-        "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        "category": "Neurotechnology",
+        "title": "Neuralink Secures FDA Approval for Pivotal Brain-Computer Interface Trial",
+        "summary": "Elon Musk\u2019s Neuralink has widened its lead in the brain implant race by receiving FDA approval to launch its first pivotal trial for an implantable brain-computer interface in the United States. This marks a critical step toward the eventual commercialization of the technology.",
+        "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
     },
     {
-        "category": "AI Security & Cryptography",
-        "title": "Anthropic Denies AI Has Broken Encryption Standards Amid Rising Concern",
-        "summary": "Anthropic software engineer Steve Weis publicly stated that its AI has not broken current encryption standards, addressing a \"Cryptography Incident Review Group\" formed by cryptographers from institutions like Stanford and MIT. This group aims to tackle advances in the field, including potential AI threats to cryptography. The statement comes amidst growing panic in the AI world regarding a rumored mathematical breakthrough that could ease factoring large numbers, which would significantly impact encryption.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        "category": "Semiconductors",
+        "title": "Restricted Nvidia Chips Discovered at Chinese Firms Linked to Alice Huang",
+        "summary": "Corporate filings reveal that nearly 400 servers equipped with some of Nvidia\u2019s most powerful AI chips were delivered to companies connected to Alice Huang and her family. The findings highlight ongoing concerns regarding compliance with U.S. chip export controls.",
+        "link": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
     },
     {
-        "category": "Cybersecurity & AI Risks",
-        "title": "College Board Reports AI-Assisted Data Breach Exposing Student Data",
-        "summary": "The College Board, administrator of the SAT and Advanced Placement tests, reported a data breach that exposed names and email addresses of students and professionals. The organization stated that attackers might have used \"sophisticated AI tools\" to access systems used for test registration and financial aid. This incident highlights the evolving threat landscape where AI is employed by malicious actors to compromise sensitive personal data, raising significant concerns about cybersecurity in educational institutions and the increasing sophistication of breaches.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+        "category": "Corporate Governance",
+        "title": "Nvidia Tightens Compliance Measures Amid Chip Smuggling Scrutiny",
+        "summary": "In response to escalating concerns over unauthorized chip distribution, Nvidia plans to hire a chief compliance officer and enforce tracking software requirements for overseas buyers of its technology. The measures follow examinations showing the company previously favored business continuity over stricter export control enforcement.",
+        "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html"
     },
     {
-        "category": "AI Market & Tech Economy",
-        "title": "Anthropic's Stock Debut Downturn Impacts Tech Start-Up Investing",
-        "summary": "Anthropic's stock debut has seen its share price drop, a development that could serve as a deterrent for Silicon Valley's traditionally fervent investment in younger companies. This decline suggests a potential cooling or re-evaluation in the AI market, which has been characterized by intense funding. The performance of a major AI player like Anthropic on the stock market is seen as an indicator for the broader tech startup ecosystem, possibly braking the pace of frenzied investment.",
-        "link": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html"
+        "category": "Philanthropy",
+        "title": "OpenAI Nonprofit Becomes Largest U.S. Charity Valued at $167 Billion",
+        "summary": "A recent tax filing revealed that the OpenAI Foundation\u2019s assets\u2014including its significant stake in the artificial intelligence lab\u2014have propelled the nonprofit to become the largest charity in the United States, with a valuation of $167 billion.",
+        "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html"
     },
     {
-        "category": "AI Adoption & Education Tech",
-        "title": "AI Features Cause Rift Between Schools and Google",
-        "summary": "A conflict has emerged between some large American school districts and Google over the tech giant's refusal to unbundle AI features from its search services for students. This issue has prompted some districts to consider removing Google products from their classrooms entirely. The dispute underscores the challenges of integrating advanced AI tools into educational environments and highlights concerns over data privacy, appropriate use, and control when AI functionalities are bundled with essential educational platforms.",
-        "link": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html"
+        "category": "Retail Tech",
+        "title": "AI Agent Shopping Activity Remains Low During Black Friday",
+        "summary": "Despite high expectations for automated commerce, new data shows that AI agents purchased only about $20 million worth of items for human users during the busiest shopping week of the year, indicating slow consumer adoption for autonomous purchasing tools.",
+        "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html"
     },
     {
-        "category": "AI Breakthroughs & Science",
-        "title": "AI Revolutionizes Mathematics, Raises Questions on Insight",
-        "summary": "Artificial intelligence is profoundly transforming the field of mathematics, with reports indicating it has helped crack what is described as \"the No. 1 problem in math.\" While AI delivers answers, it raises questions about the nature of understanding, as one mathematician noted, \"One thing that A.I. has done is that it\u2019s given us answers without insight, without understanding.\" This development signifies a major breakthrough in AI's capacity for complex problem-solving, while simultaneously prompting philosophical discussions about insight versus algorithmic solutions in scientific discovery.",
-        "link": "https://www.nytimes.com/2026/11/30/podcasts/hardfork-terence-tao.html"
+        "category": "Automotive Industry",
+        "title": "Ford to Cease Automobile Production in Germany After Nearly a Century",
+        "summary": "U.S. automaker Ford plans to stop manufacturing cars in Germany following a long operational history in Cologne. The decision stems from declining sales in Europe as affordable electric and hybrid vehicles introduced by expanding Chinese brands capture larger market share.",
+        "link": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
     },
     {
-        "category": "AI Ethics & Philosophy",
-        "title": "Decoding AI Evangelists' Stance on Human Extinction Risk",
-        "summary": "The article delves into the beliefs of some Silicon Valley AI evangelists who appear unconcerned by the potential for human extinction posed by advanced artificial intelligence. It aims to provide insight into the mindset driving the vanguard of AI development, exploring the underlying philosophical and ethical frameworks that inform their approach to existential risks. Understanding these perspectives is crucial for comprehending the broader trajectory of AI development and the debates surrounding its long-term societal impact.",
-        "link": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html"
+        "category": "Cybersecurity",
+        "title": "College Board Reports Student Data Breach Involving AI Tool",
+        "summary": "The nonprofit organization that administers the SAT and Advanced Placement tests announced that hackers utilized an AI tool to breach student accounts. The security incident affected the system used by students for test registrations and financial aid requests.",
+        "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html"
     },
     {
-        "category": "AI Competition & Geopolitics",
-        "title": "China's DeepSeek AI Impresses Silicon Valley Despite Chip Limitations",
-        "summary": "DeepSeek AI, a Chinese upstart, has garnered significant attention and praise from Silicon Valley, being called \"amazing and impressive.\" The company claims to have trained high-performing AI models effectively and cheaply, notably achieving this without relying on the most advanced chips. This development highlights China's advancements in artificial intelligence and its ability to innovate under hardware constraints, posing new dynamics in the global AI competition and potentially shifting industry perceptions about necessary computing power.",
-        "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33?mod=rss_Technology"
+        "category": "AI Development",
+        "title": "China\u2019s DeepSeek Gains Silicon Valley Attention for Cost-Effective AI Models",
+        "summary": "Chinese AI upstart DeepSeek has drawn praise from Silicon Valley tech observers for successfully training high-performing artificial intelligence models at low costs without relying on the most advanced hardware chips available.",
+        "link": "https://www.wsj.com/articles/deepseek-ai-china-tech-stocks-explained-ee6cc80e?mod=rss_Technology"
     },
     {
-        "category": "AI Investment & Health Tech",
-        "title": "Reid Hoffman Funds AI Cancer Research Startup Manas AI",
-        "summary": "LinkedIn co-founder Reid Hoffman has raised $24.6 million for Manas AI, a new startup focused on AI-driven cancer research. He co-founded the venture with Siddhartha Mukherjee, author of \"The Emperor of All Maladies.\" This significant investment by a prominent tech figure signals strong confidence in the potential of artificial intelligence to revolutionize drug discovery and advance cancer treatment, marking a notable convergence of leading minds from tech and medical science to address critical health challenges.",
+        "category": "Biotech Ventures",
+        "title": "Reid Hoffman and Siddhartha Mukherjee Launch Manas AI with $24.6 Million",
+        "summary": "LinkedIn co-founder Reid Hoffman and author Siddhartha Mukherjee have launched Manas AI, a startup focused on artificial intelligence-driven cancer research and drug discovery, securing $24.6 million in initial funding.",
         "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
     },
     {
-        "category": "AI Investment & Tech Economy",
-        "title": "Meta Announces Soaring AI Investments and Massive Data Center Expansion",
-        "summary": "Meta Platforms plans to dramatically increase its spending, projecting between $60 billion and $65 billion, primarily driven by accelerated investments in artificial intelligence and the construction of massive data centers. This announcement is the latest indication of the tech industry's escalating commitment to AI development. The substantial capital outlay underscores Meta's strategy to bolster its AI capabilities and infrastructure, positioning itself for future growth and competition in the rapidly evolving AI landscape.",
-        "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
-    },
-    {
-        "category": "Global Economy & Labor",
-        "title": "Canada Considers Reviewing Amazon Contracts Over Layoffs",
-        "summary": "Canada has issued a warning to Amazon.com, indicating it is reviewing its business ties with the company's cloud-computing unit. This action follows Amazon's decision to shut down its warehouses in Quebec, resulting in the layoff of 1,700 workers. The move by the Canadian government highlights potential implications for international corporations operating within the country, signaling scrutiny over labor practices and the economic impact of major tech company decisions on local workforces.",
+        "category": "Cloud Computing",
+        "title": "Canada Reviews Amazon Contracts Following Quebec Warehouse Closures",
+        "summary": "The Canadian government has issued a warning to Amazon.com that it is reviewing business contracts with the company\u2019s cloud computing division. The review follows Amazon's decision to close its warehouses in Quebec, resulting in the layoff of 1,700 workers.",
         "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
     },
     {
-        "category": "AI Robotics & Investment",
-        "title": "Greater Zurich Becomes Frontier Lab for Physical AI Innovation",
-        "summary": "Zurich is emerging as a significant hub for \"physical AI\" development, exemplified by local startup Enact Intelligence closing a $30 million pre-seed round. This funding was backed by notable AI pioneers such as Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their investment focuses on giving robots a sense of touch, addressing complex challenges like enabling a robot to grip objects firmly yet delicately. This signifies a growing investment trend in AI applications that bridge the digital with the physical world through robotics.",
-        "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+        "category": "Corporate Spending",
+        "title": "Meta Accelerates AI Investments with Massive Data Center Plans",
+        "summary": "Meta plans to increase its capital expenditures significantly, projecting spending between $60 billion and $65 billion. This surge highlights the ongoing acceleration of heavy financial investments by major tech companies into artificial intelligence infrastructure and massive data centers.",
+        "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
     },
     {
-        "category": "Bio-Tech & Neuro-Tech",
-        "title": "Advanced Bionic Hands Restore Sense of Touch",
-        "summary": "The next generation of bionic hands is here, offering users like Avi Davidson the ability to feel pressure. Davidson, who lost his left hand as a teenager, now uses a prosthetic wired to nerves in his forearm, allowing him to delicately handle objects for the first time in years. This breakthrough in prosthetics represents a significant advancement in human-computer interface, enabling sensory feedback that greatly enhances functionality and quality of life for amputees, pushing the boundaries of bio-integrated technology.",
-        "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/"
+        "category": "Enterprise Security",
+        "title": "Enterprise Networks Face Strain From Autonomous AI Agent Traffic",
+        "summary": "As corporations accelerate deployments of artificial intelligence, enterprise networks are experiencing severe resource strain. Industry analysis indicates that tasks executed by autonomous AI agents generate approximately 450% more network traffic than identical tasks performed by human employees.",
+        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+    },
+    {
+        "category": "Robotics",
+        "title": "Zurich Startup Enact Intelligence Secures $30M Pre-Seed to Give Robots Touch",
+        "summary": "Zurich-based robotics startup Enact Intelligence has closed a $30 million pre-seed funding round backed by prominent figures including Yann LeCun, Arthur Mensch, and Thomas Wolf. The company focuses on developing tactile sensing technology to help robots safely and accurately handle physical objects.",
+        "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
     }
 ];
