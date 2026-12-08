@@ -1,68 +1,122 @@
 window.NEWS_DATA = [
     {
-        "category": "Artificial Intelligence",
-        "title": "OpenAI and Anthropic Identify Cryptography Vulnerabilities",
-        "summary": "OpenAI and Anthropic released a joint statement discussing newly found cryptography vulnerabilities embedded in the mathematics of current internet security systems. Although the discoveries set off alarms at federal security agencies and prompted the companies to disclose them immediately, both firms emphasize that the flaws do not present an immediate threat.",
-        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-    },
-    {
-        "category": "Music Industry & AI",
-        "title": "YouTube Cuts Off Fully AI Tracks From Subscription Payouts",
-        "summary": "YouTube announced it is cutting off fully AI-generated tracks from its subscription payouts, stopping short of a complete ban or total demonetization. Additionally, the platform is launching a new likeness detection tool designed to flag AI imitators that steal artists' voices, adding to its existing likeness detection systems for video.",
-        "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-    },
-    {
-        "category": "Corporate Governance",
-        "title": "Nvidia Faults Own Leadership in SEC Filing Amid Huang Probe",
-        "summary": "In a new SEC filing explaining a delayed quarterly report, Nvidia pointed to a problem with the \"tone at the top\" and laid out internal failures in communications and controls. The disclosure comes as CEO Jensen Huang faces ongoing scrutiny, having recently testified behind closed doors before Congress.",
-        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-questions-continue/"
+        "category": "AI & Automation",
+        "title": "Instinct and DoorDash Partner for Agent-Led Deliveries",
+        "summary": "A strategic partnership between Instinct and DoorDash introduces a new level of automation to food delivery by allowing AI agents to handle the ordering process. This collaboration points toward an increasingly automated future where everyday consumer tasks are seamlessly delegated to intelligent software agents.",
+        "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
     },
     {
         "category": "Artificial Intelligence",
-        "title": "Apple Could Build a Dedicated App Store for AI Agents",
-        "summary": "Building on rumors that Apple is racing to turn Siri into a fully agentic AI chatbot integrated with third-party services, reports indicate the tech giant might go further than simple extensions. Bloomberg's Mark Gurman suggests Apple could bundle these developments into an entirely separate section of the App Store specifically for AI agents.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        "title": "Nvidia's Secret Deal with Beijing Enabled Chinese AI Labs",
+        "summary": "DeepSeek utilized technology tied to a confidential agreement between Nvidia and the Chinese government to successfully train a frontier large language model in 2024. This revelation sheds light on how complex geopolitical maneuvers and chip access channels have influenced the competitive global AI landscape.",
+        "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
     },
     {
-        "category": "Music Industry & AI",
-        "title": "Tidal To Remove Millions of AI-Generated Songs",
-        "summary": "Tidal is taking aggressive steps to appease artists and listeners by scrubbing 29 million AI-generated songs from its platform and banning any future uploads. The streaming service aims to establish a safe haven from low-quality AI music entering royalty pools.",
-        "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+        "category": "Aerospace & Defense",
+        "title": "Blue Origin Secures $10 Billion in Massive Funding Round",
+        "summary": "Jeff Bezos's space venture, Blue Origin, has raised $10 billion in its first external funding round. The historic round was led by Jeff Bezos and Coatue, with participation from Nvidia, OpenAI, and a prominent group of investment banks and venture capital firms.",
+        "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
     },
     {
-        "category": "Tech Infrastructure",
-        "title": "Meta's AI Spending Soars With Massive Data Center Investments",
-        "summary": "In the latest sign of accelerating tech industry investments into artificial intelligence, social-media giant Meta plans to spend between $60 billion and $65 billion. The massive capital allocation is targeted heavily at scaling AI capabilities and constructing giant data centers.",
+        "category": "Autonomous Logistics",
+        "title": "Wing and DoorDash Expand Drone Delivery to 50 Communities",
+        "summary": "Alphabet-owned Wing and DoorDash are scaling up their drone delivery partnership with plans to launch operations across 50 communities spanning 10 major U.S. metropolitan areas in 2027, marking a significant step toward mainstream autonomous logistics.",
+        "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+    },
+    {
+        "category": "Tech Economy & Markets",
+        "title": "Bitcoin Price Drop Triggers Margin Call for Trump Media",
+        "summary": "Trump Media & Technology Group faces a difficult financial situation after the plummeting price of bitcoin triggered a margin call. TMTG had previously borrowed $450 million earlier in the year from Coinbase and Blockchain.com, using its bitcoin stockpile as collateral.",
+        "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"
+    },
+    {
+        "category": "Enterprise Infrastructure",
+        "title": "Meta Plans Massive Capital Expenditure Surge for AI and Data Centers",
+        "summary": "Social media giant Meta plans to spend between $60 billion and $65 billion, highlighting the accelerating investments major tech companies are pouring into artificial intelligence infrastructure and massive new data centers.",
         "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
     },
     {
-        "category": "Global Trade",
-        "title": "Canada Reviews Amazon Contracts Following Quebec Layoffs",
-        "summary": "The Canadian government has warned Amazon that it is reviewing business ties with its cloud-computing unit. The review was triggered by Amazon's decision to shut down its warehouses in Quebec, a move that resulted in the sudden layoff of 1,700 workers.",
-        "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
+        "category": "Artificial Intelligence",
+        "title": "OpenAI Chief Scientist Warns Against Unchecked AI Arms Race",
+        "summary": "OpenAI chief scientist Jakub Pachocki has voiced deep concerns regarding the future trajectory of artificial intelligence development. In recent statements, Pachocki emphasized that the industry must establish a stopping point to prevent dangerous outcomes driven by an unchecked development arms race.",
+        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     },
     {
-        "category": "Artificial Intelligence",
-        "title": "Reid Hoffman Raises $24.6 Million for Manas AI",
-        "summary": "LinkedIn co-founder Reid Hoffman has teamed up with \"The Emperor of All Maladies\" author Siddhartha Mukherjee to launch Manas AI. The newly formed startup has successfully raised $24.6 million to focus on AI-driven cancer research and drug discovery.",
+        "category": "Biotech & Venture Capital",
+        "title": "Reid Hoffman Raises $24.6 Million for AI Cancer-Research Startup",
+        "summary": "LinkedIn co-founder Reid Hoffman is launching Manas AI, a new drug-discovery and cancer-research startup, alongside Siddhartha Mukherjee, author of 'The Emperor of All Maladies.' The venture secured $24.6 million in funding to apply artificial intelligence to medical challenges.",
         "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
     },
     {
-        "category": "Global Tech",
-        "title": "President Trump Visits TSMC Chip-Making Plant in Phoenix",
-        "summary": "President Trump visited the advanced semiconductor manufacturing complex in Arizona operated by Taiwan Semiconductor Manufacturing Company (TSMC). The facility represents a crucial cornerstone for the global supply of leading-edge processors used in artificial intelligence and modern computing.",
-        "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+        "category": "Hardware & Manufacturing",
+        "title": "Lego Begins Shipping 3D-Printed Parts With Working Mechanics",
+        "summary": "The Lego Group is starting to manufacture and ship new Lego elements containing tiny working mechanisms, such as a clock gearbox, by 3D-printing them out of plastic fused together with lasers. This marks a notable evolution in the company's manufacturing processes.",
+        "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
     },
     {
         "category": "Space Exploration",
-        "title": "International Race Accelerates for Very Low Earth Orbit Satellites",
-        "summary": "An international space race is underway to gain dominion over very low Earth orbit, the atmospheric region closest to the planet. Multiple engineering teams are developing novel air-breathing electric propulsion systems that scoop up wispy atmospheric gases to allow satellites to maintain sustained operations in this unique orbit.",
-        "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+        "title": "NASA Releases First Images From the Nancy Grace Roman Space Telescope",
+        "summary": "NASA has published the first seven images captured by the Nancy Grace Roman Space Telescope, which launched in August to study exoplanets, dark matter, and dark energy. The release includes a 10-gigapixel image of the Milky Way's center and a panoramic view of the Carina Nebula Complex.",
+        "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
     },
     {
-        "category": "Artificial Intelligence",
-        "title": "Anthropic's Expansion Into the Drug Discovery Industry",
-        "summary": "Frontier AI lab Anthropic, following its historic stock offering, is increasingly setting its sights on transforming the pharmaceutical sector. Industry watchers note that the lab's heavy push into computational biology resembles an AI takeover of traditional drug research methodologies from the inside out.",
-        "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+        "category": "Regulatory & Legal",
+        "title": "Nvidia Leadership Offers Conflicting Accounts on Export Controls",
+        "summary": "In congressional testimony released recently, Nvidia's general counsel Tim Teter offered a more cautious account than CEO Jensen Huang regarding the company's efforts to comply with U.S. export controls, adding to ongoing legal and regulatory scrutiny.",
+        "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"
+    },
+    {
+        "category": "Global Tech Strategy",
+        "title": "China Expands Data Center Footprint in Southeast Asia Using US Capital",
+        "summary": "A Times analysis revealed that dozens of data center projects across Southeast Asia maintain deep ties to China, with many supported by billions of dollars in American investment, highlighting how loopholes are exploited to access advanced chips and funds.",
+        "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
+    },
+    {
+        "category": "Corporate Governance",
+        "title": "Nvidia CEO Jensen Huang Shelters Billions in Shares From Estate Taxes",
+        "summary": "Nvidia chief executive Jensen Huang has sheltered shares valued at tens of billions of dollars within specialized financial vehicles designed to avoid estate taxes, according to financial reports and public records analysis.",
+        "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html"
+    },
+    {
+        "category": "Corporate M&A",
+        "title": "Tesla and SpaceX Terminate Merger Discussions Over Valuation Disagreements",
+        "summary": "Tesla and SpaceX have officially ended merger talks that would have consolidated Elon Musk's corporate empire. According to regulatory filings, the negotiations collapsed because the companies could not reach an agreement on valuation terms.",
+        "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+    },
+    {
+        "category": "AI Hardware & Markets",
+        "title": "Silicon Valley Raves Over China's Cost-Efficient DeepSeek AI",
+        "summary": "Chinese startup DeepSeek is gaining widespread acclaim across Silicon Valley for successfully training high-performing artificial intelligence models cheaply, operating effectively without relying on the most advanced semiconductor chips.",
+        "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33?mod=rss_Technology"
+    },
+    {
+        "category": "Cloud & Enterprise",
+        "title": "Canada Reviews Amazon Contracts Following Quebec Warehouse Closures",
+        "summary": "The Canadian government has warned Amazon.com that it is reviewing its business contracts with the company's cloud-computing division. The review follows Amazon's decision to shut down warehouses in Quebec, resulting in the layoffs of 1,700 workers.",
+        "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
+    },
+    {
+        "category": "Scientific Innovation",
+        "title": "Quantum Diamond Microscope Promises High-Speed Brain Imaging",
+        "summary": "Lucid Matter is developing a quantum diamond microscope designed to detect electrical signals inside the brain with unprecedented speed, offering potential breakthroughs for neuroscience and medical diagnostics.",
+        "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/"
+    },
+    {
+        "category": "Regulatory & Legal",
+        "title": "DOJ Keeps TikTok Deal Details Under Wraps via Quiet Press Release Updates",
+        "summary": "The Department of Justice has kept the full details of its controversial TikTok agreement hidden from the public and even a federal judge for months, disclosing specifics only by quietly modifying an online press release.",
+        "link": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/"
+    },
+    {
+        "category": "Space Exploration",
+        "title": "Astronomers Publish Most Detailed 3D Map of the Milky Way",
+        "summary": "Researchers have released an unprecedented 3D map of the Milky Way constructed from 1.5 trillion observations. The comprehensive view reveals thousands of new exoplanets, numerous black holes, and millions of stars across the galaxy.",
+        "link": "https://www.wired.com/story/most-detailed-3d-milky-way-map/"
+    },
+    {
+        "category": "Biotech & Pharmaceuticals",
+        "title": "Eli Lilly's Retatrutide Surpasses Zepbound in Clinical Weight Loss",
+        "summary": "Pharmaceutical maker Eli Lilly announced that its experimental obesity drug, retatrutide, achieved greater weight loss results than Zepbound. The company plans to submit the drug for formal FDA approval in early 2027.",
+        "link": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/"
     }
 ];
