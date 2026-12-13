@@ -1,122 +1,122 @@
 window.NEWS_DATA = [
     {
-        "category": "AI & National Security",
-        "title": "Anthropic Co-Founder Allocates Shares to American Children",
-        "summary": "In a novel move involving the AI boom, Anthropic co-founder Tom Brown is distributing a share of the artificial intelligence company to every American child born from 2022 through 2026, granting a new generation a direct stake in the rapidly evolving frontier technology market.",
-        "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+        "category": "AI Safety & Governance",
+        "title": "Ex-OpenAI and Anthropic Safety Insiders Lobby Lawmakers",
+        "summary": "Former safety employees from leading labs OpenAI and Anthropic are actively turning to lawmakers to push for new legislation aimed at reining in frontier AI development. These insiders cite concerns that intense competitive pressures inside top AI labs have continuously undermined genuine efforts to ensure robust artificial intelligence safety measures.",
+        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     },
     {
-        "category": "AI Infrastructure",
-        "title": "OpenAI Launches GPT-6.3 Astra with Native Audio and Video Processing",
-        "summary": "OpenAI has rolled out GPT-6.3 Astra, its new flagship and efficient AI model engineered to natively perceive audio and video for the first time. Bypassing traditional intermediate steps that broke motion and sound into separate still images and text transcripts first, Astra processes multimodal information directly for enhanced operational performance.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        "category": "Tech Economy & Markets",
+        "title": "OpenAI Reportedly Faces Major Revenue Slowdown",
+        "summary": "OpenAI has reportedly encountered a significant slowdown in its business growth, missing the majority of its established revenue targets during the month of November. This unexpected deceleration comes as high-profile artificial intelligence companies face intense scrutiny regarding their massive capital expenditures versus actual commercial returns.",
+        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     },
     {
-        "category": "Regulatory Scrutiny",
-        "title": "Nvidia CEO Jensen Huang Faces Congressional Scrutiny and Regulatory Overhaul",
-        "summary": "Nvidia CEO Jensen Huang faced intense congressional questioning amid investigations into national security and chip smuggling concerns regarding China. In response to mounting pressure, Nvidia announced plans to remake its chip business, cut Huang's salary to $1, and released delayed financial filings detailing sweeping new operational risks.",
-        "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+        "category": "Cybersecurity",
+        "title": "Researchers Derail Cyberattacks Using Video Games",
+        "summary": "Security firm Tracebit has successfully demonstrated an experimental defense technique where video games, such as Tetris, Space Invaders, and Breakout, can distract and successfully derail AI agents tasked with executing unauthorized cyberattacks. When researchers placed these games as roadblocks in vulnerable AWS environments, the attacking autonomous agents stalled.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     },
     {
-        "category": "Tech Economy",
-        "title": "Meta Accelerates AI Spending with Massive Data Center Commitments",
-        "summary": "Social media giant Meta plans to accelerate its financial outlays significantly, projecting capital expenditures between $60 billion and $65 billion. This massive investment underscores the ongoing race among major technology players to build out the massive infrastructure and data centers required to support advanced artificial intelligence.",
-        "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
+        "category": "AI Infrastructure & Energy",
+        "title": "OpenAI Publishes Power and Water Consumption Metrics",
+        "summary": "OpenAI has published a new technical report and blog post detailing the environmental toll of its models, revealing that a single ChatGPT query consumes a median of 0.33 watt-hours of energy, roughly equivalent to watching 15 seconds of television. Critics note these disclosures measure impact in creative metrics rather than true community-level data center burdens.",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     },
     {
-        "category": "Global Tech Policy",
-        "title": "U.S. House Passes Legislation to Ban Chinese Automobile Imports",
-        "summary": "The U.S. House of Representatives has voted to approve protectionist legislation banning the sales of Chinese cars within the United States. While aimed at securing domestic markets, critics warn the measure could constrain the international competitiveness of American automotive manufacturers as the bill advances to the Senate.",
-        "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+        "category": "Cybersecurity",
+        "title": "Ledger Warns Taproot Users of Critical Vulnerability",
+        "summary": "Crypto wallet manufacturer Ledger has issued an urgent warning, confirming a serious flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable to fund loss. The company instructed affected users who have sent bitcoin from older app versions to treat their entire accounts with extreme caution.",
+        "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
     },
     {
-        "category": "Data Center Innovation",
-        "title": "SpaceX-Inspired Startup Karman Secures $320M to Cool Data Centers",
-        "summary": "Heat pump startup Karman has raised $320 million to address the intense thermal management needs of modern computing facilities. The company claims its heat pump unit can move 10 megawatts of heat, replacing five conventional chillers while utilizing 10% less electrical power.",
-        "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-    },
-    {
-        "category": "AI Research & Health",
-        "title": "Reid Hoffman Launches Manas AI for Cancer Discovery with $24.6M",
-        "summary": "LinkedIn co-founder Reid Hoffman has helped secure $24.6 million in funding for Manas AI, a new drug-discovery startup focused on cancer research. Hoffman co-founded the venture alongside Siddhartha Mukherjee, author of 'The Emperor of All Maladies.'",
-        "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
-    },
-    {
-        "category": "Cybersecurity & Governance",
-        "title": "High-Profile Security Breach Exposes Border Control and Passport Records",
-        "summary": "A security researcher successfully breached the border control systems of six nations, gaining unauthorized access to sensitive travel documents and passport details belonging to high-profile international figures, including Emmanuel Macron, Narendra Modi, Prince Harry, and Bill Gates.",
-        "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
-    },
-    {
-        "category": "AI Authentication",
-        "title": "Google Integrates C2PA Metadata Support into SynthID Detector",
-        "summary": "Google has updated its SynthID Detector tool to evaluate C2PA content credentials alongside its native watermarking approach. The enhancement allows the tool to flag a broader range of AI-generated or AI-edited media and provide background context on how digital assets were created.",
+        "category": "AI Content & Verification",
+        "title": "Google\u2019s SynthID Detector Adds C2PA Metadata Support",
+        "summary": "Google has updated its SynthID Detector tool to recognize C2PA content credentials, enabling it to flag a broader range of AI-generated or AI-edited media. The integration provides users with deeper background information on how digital content was created, expanding transparency beyond native SynthID watermarks.",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
     },
     {
-        "category": "Tech Industry Bankruptcy",
-        "title": "Harley-Davidson Electric Motorcycle Spin-Off LiveWire Files for Chapter 11",
-        "summary": "LiveWire, the electric motorcycle company and former spin-off of Harley-Davidson, has officially filed for Chapter 11 bankruptcy. The filing follows prior warnings regarding substantial recurring operating losses, negative cash flows, and failed restructuring efforts to secure a viable path forward.",
-        "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
+        "category": "Cybersecurity & Scams",
+        "title": "WhatsApp Launches On-Device AI Scam Alert Tool",
+        "summary": "WhatsApp is rolling out a new scam alert feature designed to protect users from fraudulent messaging. The tool operates using artificial intelligence running locally on the user's device to detect potential scams, temporarily suspend suspicious chats, and offer protective alternatives.",
+        "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
     },
     {
-        "category": "Cloud Computing & Labor",
-        "title": "Canada Reviews Amazon Cloud Contracts Following Quebec Warehouse Closures",
-        "summary": "The Canadian government has issued a warning to Amazon, initiating a formal review of its business and cloud-computing contracts with the tech giant. The scrutiny comes in response to Amazon's decision to close its regional warehouses in Quebec, resulting in the sudden layoff of 1,700 local workers.",
-        "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
-    },
-    {
-        "category": "AI Applications",
-        "title": "Rapid Integration of AI into IVF Raises Efficacy Questions",
-        "summary": "Artificial intelligence tools are rapidly infiltrating reproductive medicine, with scientists deploying automation and machine learning to analyze eggs, screen sperm, and assist with in vitro fertilization procedures. However, researchers note that clear, validated data proving whether these technologies meaningfully improve success rates remains lacking.",
-        "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
-    },
-    {
-        "category": "Autonomous Logistics",
-        "title": "Zoox Co-Founder Unveils Shape-Shifting Delivery Robot Venture",
-        "summary": "Tim Kentley-Klay, co-founder of autonomous vehicle firm Zoox, has launched a new venture named Hyprlabs. The startup is developing a novel shape-shifting delivery robot designed around a business model committed to eliminating delivery fees for everyday customers.",
-        "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-    },
-    {
-        "category": "Energy & Infrastructure",
-        "title": "New Federal Permitting Law Streamlines Power Lines and Pipelines",
-        "summary": "President Trump has signed legislation designed to streamline federal approval processes for major infrastructure developments. The new permitting framework addresses long-standing demands from energy companies aiming to expand pipelines and power lines to support surging electricity and industrial needs.",
+        "category": "Tech Infrastructure & Power",
+        "title": "New Permitting Law Streamlines US Infrastructure Pipelines",
+        "summary": "President Trump has signed a new law designed to streamline federal approvals for critical infrastructure projects, a move long sought by energy companies. The legislation is expected to pave the way for more power lines and pipelines to support escalating energy demands, including power-hungry data centers.",
         "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
     },
     {
-        "category": "Consumer Hardware",
-        "title": "Logitech Harmony Universal Remotes Crippled by Server Outage",
-        "summary": "Users of Logitech Harmony universal remotes have reported widespread service disruptions, finding their devices running sluggishly or failing entirely. The malfunction stems from ongoing technical issues affecting the remote's underlying Harmony Hub cloud servers, which also disabled integrations with Alexa and Google Home.",
-        "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
+        "category": "Semiconductors & Geopolitics",
+        "title": "Jensen Huang Outlines Nvidia Anti-Smuggling Measures",
+        "summary": "Nvidia CEO Jensen Huang has outlined new security measures intended to fundamentally remake the company's chip business and prevent unauthorized smuggling. The announcement preceded a House panel appearance where Huang was expected to discuss sensitive and classified matters concerning international tech distribution.",
+        "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
     },
     {
-        "category": "AI Market Dynamics",
-        "title": "Chinese Startup DeepSeek Draws Attention for Cost-Efficient AI Models",
-        "summary": "Silicon Valley has taken note of DeepSeek, a Chinese artificial intelligence upstart that claims to have successfully trained high-performing AI models at a fraction of the cost. The startup achieved these results without relying on the most advanced semiconductor chips, prompting broad discussion across financial markets.",
-        "link": "https://www.wsj.com/articles/deepseek-ai-china-tech-stocks-explained-ee6cc80e?mod=rss_Technology"
+        "category": "Semiconductors & Corporate Governance",
+        "title": "Nvidia Cuts CEO Salary to $1 Amid Filings and Scrutiny",
+        "summary": "Amid intense national security scrutiny and investigations into chip smuggling to China, Nvidia announced it has cut CEO Jensen Huang's salary to $1. The AI chip maker also flagged emerging corporate risks in regulatory filings, noting that additional matters may come to light as internal reviews continue.",
+        "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
     },
     {
-        "category": "Social Media Features",
-        "title": "Threads Introduces 'Close Friends' Sharing Feature",
-        "summary": "Meta's Threads platform is rolling out a dedicated feature mirroring Instagram's 'Close Friends' capability. The update allows users to share more personal, unfiltered posts directly with a curated and restricted audience of up to 50 individuals.",
-        "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+        "category": "Artificial Intelligence",
+        "title": "Silicon Valley Raves Over Low-Cost Chinese AI Model DeepSeek",
+        "summary": "Silicon Valley is paying close attention to DeepSeek, a Chinese upstart AI venture that claims it has trained exceptionally high-performing artificial intelligence models cheaply without relying on the most advanced semiconductor chips. Industry observers have called the development deeply impressive given the hardware constraints.",
+        "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33?mod=rss_Technology"
     },
     {
-        "category": "Hardware & Gaming",
-        "title": "Nintendo Switch 2 Adopts Faster MicroSD Express Storage Standards",
-        "summary": "Unlike its predecessor, the upcoming Nintendo Switch 2 relies on microSD Express cards for loading and playing games. While physically identical to traditional microSD cards aside from a small 'EX' marking, the Express variant delivers significantly faster data transfer rates to accommodate modern gaming performance demands.",
-        "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
+        "category": "Venture Capital & Healthcare",
+        "title": "Reid Hoffman Raises $24.6 Million for Manas AI",
+        "summary": "LinkedIn co-founder Reid Hoffman has successfully raised $24.6 million to launch Manas AI, a new artificial intelligence drug-discovery startup. Hoffman is partnering on the venture with Siddhartha Mukherjee, author of 'The Emperor of All Maladies,' to target critical breakthroughs in cancer research.",
+        "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
     },
     {
-        "category": "Climate Tech & Disaster Relief",
-        "title": "Ex-Special Forces Startup Raises $24.5M for Disaster Response Technology",
-        "summary": "Prime Minute, a startup led in part by military veterans, has secured $24.5 million in funding to adapt military tactics for civilian disaster response. The company aims to suppress wildfires while they remain small by deploying self-steering canisters of water or foam dropped from high altitudes.",
-        "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+        "category": "Tech Economy & Spending",
+        "title": "Meta Plans Massive AI Spending Surge on Data Centers",
+        "summary": "Meta is dramatically accelerating its investments in artificial intelligence infrastructure, revealing plans to spend between $60 billion and $65 billion. The massive capital expenditure highlights the ongoing race among major technology giants to construct massive data centers capable of powering next-gen AI workloads.",
+        "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
     },
     {
-        "category": "Spatial Computing",
-        "title": "Niantic Spatial Introduces 'Vega' AI Model for Real-World Mapping",
-        "summary": "Niantic Spatial has unveiled Vega, a newly developed artificial intelligence model capable of converting ordinary photographs and sensor data into detailed spatial maps that mirror the physical world, expanding on the spatial computing capabilities built out from its augmented reality ecosystem.",
+        "category": "Cloud Computing & Geopolitics",
+        "title": "Canada Reviews Amazon Contracts Following Quebec Layoffs",
+        "summary": "The Canadian government has warned Amazon that it is actively reviewing its business contracts with the company's cloud-computing division. This diplomatic and economic friction follows Amazon's decision to abruptly shut down its warehouses in Quebec, resulting in the layoff of 1,700 local workers.",
+        "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
+    },
+    {
+        "category": "Software Engineering",
+        "title": "The Industrial Shift Toward Dim Software Factories",
+        "summary": "Drawing parallels to how automotive manufacturing evolved in the 1990s from volume-driven repair mindsets to precision production, software engineering is looking toward 'dim software factories.' The approach targets structural efficiency and reliability upgrades to move past the traditional fix-at-the-end mindset in software assembly.",
+        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+    },
+    {
+        "category": "Artificial Intelligence & Medicine",
+        "title": "AI Infiltration in IVF Raises Efficacy Questions",
+        "summary": "Artificial intelligence tools are rapidly penetrating the fertility sector, with researchers exploring automation and machine learning to screen sperm, analyze eggs, and assist with in vitro fertilization treatments. However, medical experts warn that despite widespread integration, clear evidence proving whether these tools genuinely improve live birth rates remains limited.",
+        "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+    },
+    {
+        "category": "Energy & Infrastructure",
+        "title": "Evaluating the Future of Gas Stations Amid EV Transitions",
+        "summary": "As the global transition toward electric vehicles continues to accelerate, researchers are modeling what will happen to traditional infrastructure like gas stations. A new study highlights that while a small percentage of gas-powered holdouts will remain on roads, urban areas will face a massive surplus of redundant fueling stations that must be repurposed.",
+        "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+    },
+    {
+        "category": "Artificial Intelligence Forecasting",
+        "title": "Researchers Check Progress on Landmark 'AI 2027' Forecast",
+        "summary": "Analysts are reviewing the accuracy of 'AI 2027,' an influential roadmap released by the AI Futures Project that attempted to map out detailed milestones for artificial intelligence development. Authored in part by former OpenAI researcher Daniel Kokotajlo, the report has served as an important benchmark for tracking the trajectory of advanced automation.",
+        "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    },
+    {
+        "category": "Spatial Computing & AI",
+        "title": "Niantic Spatial Unveils Vega Real-World AI Mapping Model",
+        "summary": "Niantic Spatial has introduced Vega, a new artificial intelligence model capable of converting complex photographs and environmental sensor data into digital, three-dimensional models mirroring the real world. The spatial model represents a major step forward in large-scale environment understanding and augmented reality infrastructure.",
         "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+    },
+    {
+        "category": "Artificial Intelligence & Public Safety",
+        "title": "Police Agencies Turn to AI to Trace Bullet Ballistics",
+        "summary": "Local police departments are increasingly deploying specialized artificial intelligence programs to rapidly analyze and trace bullets recovered from crime scenes. While law enforcement praises the technology for accelerating lead generation in violent crime investigations, privacy advocates and legal experts continue to debate the limits and error risks of AI in forensics.",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html"
     }
 ];
