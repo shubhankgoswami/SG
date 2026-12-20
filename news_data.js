@@ -1,122 +1,110 @@
 window.NEWS_DATA = [
     {
-        "category": "Cybersecurity & Risk",
-        "title": "CISOs Sound Alarm Over AI Cyberattacks",
-        "summary": "A massive uptick in AI-driven cyberattacks has chief information security officers heavily alarmed regarding their defense capabilities against advanced cybercriminal and government-backed attackers. With threat vectors rapidly escalating, some security leaders believe that the worst of these automated offensive capabilities is still yet to come, placing immense pressure on enterprise response protocols.",
-        "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+        "category": "AI Breakthroughs",
+        "title": "OpenAI Solves Millennium Prize Math Problem",
+        "summary": "OpenAI claims to have successfully solved one of mathematics' most complex open problems, overcoming a decades-long challenge that has consistently eluded the world's leading mathematicians. If verified, this accomplishment adds to a rapid series of artificial intelligence breakthroughs that are reshaping the field and leaving human researchers struggling to keep up with rapid technical milestones.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     },
     {
-        "category": "AI Infrastructure",
-        "title": "Meta Accelerates AI Capital Spending",
-        "summary": "Social media giant Meta plans to massively increase its spending on artificial intelligence and expansive new data center infrastructure. The company's upcoming expenditure is projected to land between $60 billion and $65 billion, serving as the latest indicator of accelerated corporate investments pouring into large-scale artificial intelligence development and computational resources.",
+        "category": "Tech Economy",
+        "title": "Meta Escalates AI Investments With Massive Outlays",
+        "summary": "Social media giant Meta plans to spend between $60 billion and $65 billion, marking the latest clear sign of accelerating investments into artificial intelligence by major technology corporations. This substantial capital allocation highlights the escalating financial commitments being poured into infrastructure and massive new data centers to secure competitive advantages in the AI landscape.",
         "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f?mod=rss_Technology"
     },
     {
-        "category": "AI & Enterprise",
-        "title": "Anthropic Paces Development Amid Wall Street Optimism",
-        "summary": "While Wall Street projects trillion-dollar revenues for Anthropic, the AI company itself, safety researchers, and lawmakers are actively pushing for strict controls to pace the rapid development of increasingly powerful AI models. This tension highlights an ongoing market divide between aggressive financial capitalization and calls for measured safety protocols.",
-        "link": "https://techcrunch.com/2026/12/18/anthropic-want-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-    },
-    {
-        "category": "Regulatory Policy",
-        "title": "FTC and DOJ Target Reverse Acquihires",
-        "summary": "Deals where major technology companies acquire both talent and technology simultaneously from startups have drawn new regulatory scrutiny. The Federal Trade Commission and the Department of Justice issued a direct policy statement declaring that these 'reverse acquihires' must still undergo proper antitrust review and reporting, particularly in the current AI landscape.",
-        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-    },
-    {
-        "category": "AI Infrastructure",
-        "title": "The Hidden Methane Math of Data Centers",
-        "summary": "In the ongoing race to secure massive computing power for artificial intelligence, major tech companies are counting on specialized gas engines to power infrastructure. However, MIT Tech Review highlights that these engines could substantially boost emissions of methane, a powerful greenhouse gas, complicating the energy math behind data center development for firms like Anthropic, Google, Meta, and OpenAI.",
-        "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-    },
-    {
-        "category": "Global Tech Markets",
-        "title": "CoreWeave\u2019s Debt-Fueled AI Expansion",
-        "summary": "CoreWeave has scaled rapidly to construct an empire of data centers that provide foundational computing power to tech heavyweights like Microsoft, OpenAI, and Nvidia. However, industry analysts note the underlying vulnerability of the enterprise, which currently teeters atop a significant mountain of debt to prop up the broader AI boom.",
+        "category": "Infrastructure Risk",
+        "title": "CoreWeave\u2019s Debt-Driven Rise in the AI Boom",
+        "summary": "CoreWeave\u2019s founders rapidly turned a hobby into a sprawling empire of data centers providing crucial infrastructure to tech giants like Microsoft, OpenAI, and Nvidia. However, the company is now teetering atop a mountain of debt, raising concerns about systemic financial vulnerabilities underpinning the broader artificial intelligence infrastructure boom.",
         "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
     },
     {
-        "category": "AI Capabilities",
-        "title": "OpenAI Introduces Live Video Chat",
-        "summary": "OpenAI has officially expanded ChatGPT\u2019s multimodal capabilities by adding live video chat functionality. This feature enables users to show ChatGPT their real-world surroundings dynamically through a phone camera, allowing the model to generate contextual answers based directly on what it is visually observing.",
-        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-    },
-    {
-        "category": "Internet Governance",
-        "title": "Cloudflare Data Confirms Bot Internet Takeover",
-        "summary": "Data compiled in a global internet review by Cloudflare indicates that automated bots have officially outnumbered human internet traffic for the first time. The findings highlight a dramatic shift in web traffic patterns, pointing to a heavily automated internet ecosystem driven by crawling and scraping operations.",
-        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-    },
-    {
-        "category": "Geopolitics & Supply Chain",
-        "title": "Global Stakes of Rare Earth Metal Control",
-        "summary": "Leaders at major international economic summits have increasingly turned their attention to critical mineral dependencies. Discussions surrounding lanthanide metals like dysprosium highlight how heavily the global political and technological order hinges on supply chain controls over rare earth elements.",
-        "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-    },
-    {
-        "category": "Venture Capital",
-        "title": "Sequoia Portfolio Returns Remain Resilient",
-        "summary": "Data from institutional portfolios, such as the University of California\u2019s holdings, indicate that Sequoia Capital\u2019s returns are holding up strongly while the broader field of venture capital peers struggles. The trend highlights ongoing challenges in fund-to-fund consistency and manager retention within the asset class.",
-        "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
-    },
-    {
-        "category": "Enterprise Security",
-        "title": "AdvancedMD Outage Disrupts 65,000 Providers",
-        "summary": "Healthcare software provider AdvancedMD took its systems offline due to an active security concern, disrupting clinical access across 65,000 medical providers. The multi-day outage has heavily impacted critical operational workflows, including patient records access, electronic prescribing, telehealth appointments, scheduling, and medical billing.",
-        "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
-    },
-    {
-        "category": "Geopolitical Trade",
-        "title": "Congress Approves Legislation Banning Chinese Vehicles",
-        "summary": "In an aggressive legislative move aimed at protecting domestic automotive manufacturers, Congress has advanced a bill to keep vehicles produced by Chinese companies entirely out of the United States market until at least the year 2042, sending the measure forward for official enactment.",
-        "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
-    },
-    {
-        "category": "AI Research & Health",
-        "title": "Reid Hoffman Backs Manas AI for Cancer Research",
-        "summary": "LinkedIn co-founder Reid Hoffman has helped secure $24.6 million in funding to launch Manas AI, a new startup focused on applying artificial intelligence to drug discovery and cancer research. Hoffman co-founded the venture alongside Siddhartha Mukherjee, author of 'The Emperor of All Maladies'.",
-        "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
-    },
-    {
-        "category": "AI Innovation",
-        "title": "Thinking Machines Launches Real-Time AI Model",
-        "summary": "Following a turbulent period, Murati's venture Thinking Machines has delivered a tangible product milestone by launching its real-time artificial intelligence model in a limited preview release, roughly seven months after it was initially showcased to the public.",
-        "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-    },
-    {
-        "category": "Cloud & Enterprise Computing",
-        "title": "Canada Reviews Amazon Contracts Following Layoffs",
-        "summary": "The Canadian government has issued warnings to Amazon regarding its cloud-computing business relationships. The review was triggered by Amazon's decision to shut down its regional warehouses in Quebec, a move that resulted in the immediate layoff of 1,700 workers.",
-        "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
-    },
-    {
-        "category": "Digital Rights",
-        "title": "EFF Challenges Google Search AI Summaries",
-        "summary": "Digital rights organization the Electronic Frontier Foundation (EFF) has publicly called on Google to provide a native option allowing all users to completely disable AI-generated summaries in Search. To enforce user choice, the group has simultaneously launched a free browser extension capable of stripping AI summaries from search engine results.",
-        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-    },
-    {
-        "category": "Corporate Governance",
-        "title": "Nvidia Board Details Jensen Huang's Return to Congress",
-        "summary": "In an official correspondence directed to Senator Cory Booker, Nvidia\u2019s board of directors outlined the operational pressures that necessitated bringing back embattled executive Jensen Huang. The letter also shed light on past interactions between corporate leadership and Trump administration trade officials.",
+        "category": "Geopolitics & Chips",
+        "title": "Nvidia Board Defends Jensen Huang\u2019s Return to Congress",
+        "summary": "In a formal letter to Senator Cory Booker, Nvidia\u2019s board detailed the reasons behind the rapid return of embattled executive Jensen Huang. The communication also outlined specific interactions with Trump administration officials amidst ongoing high-stakes scrutiny over chip sales and global market regulations.",
         "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
     },
     {
-        "category": "AI Applications",
-        "title": "OpenAI Expands Skydive Voice Control to Windows",
-        "summary": "Following its initial launch on macOS, OpenAI has expanded its desktop computer voice control mode, Skydive, to the ChatGPT application for Windows. Additionally, the company is temporarily opening up broader access to the feature beyond its highest-tier Pro subscription plans.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        "category": "AI Infrastructure",
+        "title": "The Shocking Methane Math of Data Center Growth",
+        "summary": "In the ongoing race to secure immense AI computing power, major technology developers are increasingly counting on a specific type of gas engine. According to reports, this technology could substantially boost emissions of methane, a powerful greenhouse gas, complicating the environmental footprint of data centers powering models for Anthropic, Google, Meta, and OpenAI.",
+        "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
-        "category": "AI Competitors",
-        "title": "Silicon Valley Takes Notice of China\u2019s DeepSeek AI",
-        "summary": "Silicon Valley tech circles have expressed strong surprise and admiration for DeepSeek, a Chinese upstart AI model. The system has gained critical acclaim for achieving high-performing benchmark results efficiently, without relying on the most advanced semiconductor chips available.",
+        "category": "Global Markets",
+        "title": "Silicon Valley Raves Over Cost-Effective DeepSeek AI",
+        "summary": "Chinese upstart DeepSeek has captured Silicon Valley's attention by training high-performing artificial intelligence models cheaply, operating successfully without utilizing the absolute most advanced semiconductors. Industry observers have praised the model as impressive despite its reliance on less-advanced chips.",
         "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33?mod=rss_Technology"
     },
     {
-        "category": "Regulatory Scrutiny",
-        "title": "Senators Issue Subpoenas and Testimony Requests to Nvidia",
-        "summary": "The Senate Banking Committee has escalated its inquiries into the semiconductor sector by requesting appearances from Nvidia\u2019s board, its general counsel, and Commerce Department officials. The proceedings will feature both closed-door interviews and public hearings regarding strategic chip sales and governance.",
-        "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+        "category": "Cybersecurity",
+        "title": "CISOs Alarm Over AI-Driven Cyberattack Surges",
+        "summary": "Chief Information Security Officers are facing a massive uptick in AI-driven cyberattacks, leaving leadership alarmed and deeply concerned regarding their defensive posture against sophisticated cybercriminal and government-backed actors. Many security professionals believe that the most severe threats are still yet to come.",
+        "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+    },
+    {
+        "category": "AI Automation",
+        "title": "OpenAI Desktop Agents Demonstrate Rapid Autonomous Execution",
+        "summary": "Testing of OpenAI's desktop agent, Skydive, demonstrated its capability to autonomously navigate mobile and desktop tasks at high speeds, ranging from playing casual games and replying to direct messages to negotiating purchases. The tool's speed and execution underline the rapid advancement of consumer-facing AI agent capabilities.",
+        "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+    },
+    {
+        "category": "Global Shifts",
+        "title": "Cloudflare Data Confirms Bots Outnumber Humans Online",
+        "summary": "Data from a global internet review by Cloudflare reveals that automated bots have officially outnumbered human users online for the first time. The findings highlight a fundamental transformation in internet traffic dynamics, underscoring the automated and heavily synthetic nature of modern web ecosystems.",
+        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+    },
+    {
+        "category": "Regulatory Pressure",
+        "title": "Canada Reviews Amazon Contracts Following Quebec Layoffs",
+        "summary": "The Canadian government has warned Amazon.com that it is actively reviewing business contracts with the company\u2019s cloud-computing unit. This diplomatic and economic pushback follows Amazon's decision to close warehouses in Quebec, resulting in the sudden layoff of 1,700 local workers.",
+        "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66?mod=rss_Technology"
+    },
+    {
+        "category": "Government & Tech",
+        "title": "FAA Whistleblower Cites AI Integration Friction",
+        "summary": "An air traffic controller serving with the Federal Aviation Administration reported that the hasty integration of an AI tool known as the SMART system has left professional colleagues deeply confused and frustrated, highlighting operational frictions in adopting automated systems into critical national infrastructure.",
+        "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+        "category": "Geopolitics & Trade",
+        "title": "US Congress Advances Legislation Banning Chinese Vehicles",
+        "summary": "Congress has sent a newly passed bill to the executive branch designed to block vehicles from Chinese manufacturing companies from entering the United States until at least 2042. The legislation is structured to heavily protect domestic automotive manufacturers from foreign market pressures.",
+        "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+    },
+    {
+        "category": "Venture Capital",
+        "title": "Reid Hoffman Launches Manas AI for Cancer Research",
+        "summary": "LinkedIn co-founder Reid Hoffman has successfully raised $24.6 million to back a new artificial intelligence drug-discovery startup named Manas AI. He is partnering on the venture alongside Siddhartha Mukherjee, the acclaimed author of 'The Emperor of All Maladies'.",
+        "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
+    },
+    {
+        "category": "Regulatory Action",
+        "title": "FTC Complaint Details Google's Gemini Push for Children",
+        "summary": "The Federal Trade Commission released a detailed 49-page complaint outlining internal company documents that reveal how Google promoted its Gemini chatbot for children. The regulatory filing exposes strategic enterprise decisions behind deploying generative AI tools into educational settings.",
+        "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html"
+    },
+    {
+        "category": "Tech Economy",
+        "title": "US Stock Market Rebounds From Steep Tech Losses",
+        "summary": "Equities rallied following weeks of steep losses across major indexes, providing a temporary market rebound as the S&P 500 index hovered near the edge of erasing its accumulated gains for the year 2026. The volatility has heavily reflected fluctuating sentiment across technology and AI sectors.",
+        "link": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
+    },
+    {
+        "category": "Global Resources",
+        "title": "G20 Leaders Tackle Rare Earth Dependencies",
+        "summary": "Global leaders converging at international economic summits addressed critical geopolitical vulnerabilities tied to lanthanide metals and rare earth elements. International political stability and technological manufacturing pipelines are increasingly pivoting on access to materials like dysprosium, heavily dominated by Chinese supply chains.",
+        "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+    },
+    {
+        "category": "Legal & Corporate",
+        "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
+        "summary": "Disgraced entrepreneur Elizabeth Holmes, founder of the blood-testing startup Theranos, has officially filed a legal motion seeking to vacate her 2022 fraud conviction. Holmes was originally convicted on multiple counts of defrauding investors following the high-profile collapse of her medical technology enterprise.",
+        "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+    },
+    {
+        "category": "Enterprise IT",
+        "title": "Gartner Highlights Hybrid Computing as Top Enterprise Trend",
+        "summary": "Enterprise IT strategies are shifting away from a strict cloud-first model as organizations look to modernize infrastructure specifically for artificial intelligence workloads. Gartner has officially named hybrid computing as the top trend reshaping enterprise infrastructure, with businesses seeking to keep critical systems closer to home.",
+        "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
     }
 ];
