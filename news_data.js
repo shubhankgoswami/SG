@@ -1,122 +1,122 @@
 window.NEWS_DATA = [
     {
-        "category": "AI Security & Breaches",
-        "title": "Google Confirms Code Theft from Gemini Models",
-        "summary": "In a milestone confirmation for the artificial intelligence industry, Google revealed that an attacker successfully stole proprietary code from two of its Gemini AI models. The incident marks the first time a major developer has publicly verified that its core artificial intelligence architecture was compromised by an outsider. Concurrently, the FBI has launched an active investigation into the cyberattack, working alongside Google to resolve the breach as scrutiny intensifies over enterprise-grade AI security.",
+        "category": "AI Security",
+        "title": "Google Gemini Code Breach Under FBI Investigation",
+        "summary": "The FBI is actively investigating a sophisticated cyberattack against Google in which unauthorized actors successfully stole proprietary code from two newly released Gemini AI models. This incident marks a historic milestone, as it represents the first time a major artificial intelligence developer has officially confirmed that its core model code was compromised by an outside attacker.",
         "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
-        "category": "Tech Industry Scandals",
-        "title": "Nvidia CEO Jensen Huang Implicated in Megaspeed Scandal",
-        "summary": "Federal investigators closed in on Alice Huang, an executive at Megaspeed who was reportedly having an affair with Nvidia CEO Jensen Huang. Internal documents revealed how Megaspeed functioned as an obscure Singaporean conduit that illegally funneled restricted American artificial intelligence chips into China. The spectacular fallout has triggered massive investigations and severe geopolitical consequences for the chipmaking giant.",
-        "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-spy-trump.html"
-    },
-    {
-        "category": "AI Corporate Espionage",
-        "title": "SpaceX Caught Illegally Using Anthropic AI Models",
-        "summary": "Engineers at Elon Musk\u2019s aerospace firm SpaceX covertly utilized artificial intelligence models developed by Anthropic to train the company's proprietary Grok chatbot. Anthropic detected the unauthorized usage and swiftly cut off SpaceX's access to its models. This incident highlights growing concerns over intellectual property theft and unfair model training practices across competing generative AI labs.",
-        "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
-    },
-    {
-        "category": "Corporate Governance & AI",
-        "title": "Meta AI Chief's Leaked Audio Sparks Outrage",
-        "summary": "Leaked audio from a private gathering of startup founders revealed Meta AI chief Alexandr Wang making unsparing and offensive comments about human capabilities. In the recording, Wang asserted that artificial intelligence will rapidly outrun human intelligence, stating that humans are 'so stupid' and predicting a post-work society where humans are entirely supplanted. The remarks starkly contrast with Meta's publicly sunny marketing narratives surrounding artificial intelligence.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-    },
-    {
-        "category": "Big Tech Financials",
-        "title": "Meta Accelerates Spending With Massive AI Data Centers",
-        "summary": "In the latest sign of the tech industry's hyper-aggressive capital expenditure cycle, social media giant Meta announced plans to surge its spending on artificial intelligence and massive data center infrastructure. The company expects to invest between $60 billion and $65 billion as it builds out unprecedented computational capacity to support its ambitious next-generation AI foundation models and products.",
+        "category": "AI Industry",
+        "title": "Meta Accelerates AI Spending with Massive Data Center Outlays",
+        "summary": "Signaling an aggressive acceleration of industry-wide artificial intelligence investments, social media giant Meta has announced plans to ramp up its capital expenditures. The company expects to spend between $60 billion and $65 billion, driven heavily by the construction of massive new data centers designed to handle next-generation workloads.",
         "link": "https://www.wsj.com/articles/meta-spending-ai-facebook-data-centers-9452a88f"
     },
     {
-        "category": "Cloud Infrastructure",
-        "title": "Nvidia's Neocloud Financial Backing Faces Tumultuous 2027",
-        "summary": "The ecosystem of 'neoclouds'\u2014smaller specialized companies that buy Nvidia chips and rent out compute to AI developers\u2014faces a volatile outlook for 2027. These firms were originally built with extensive financial support and direct investments from Nvidia, including companies like CoreWeave, Crusoe, Lambda, Nebius, and Nscale. With chip supply dynamics shifting, Nvidia's potential retreat from backing these vendors leaves their growth trajectory hanging in the balance.",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        "category": "Corporate Governance",
+        "title": "Nvidia CEO Jensen Huang Implicated in Singaporean Chip Conduit Scandal",
+        "summary": "Investigative reports have revealed a stunning fallout surrounding Nvidia CEO Jensen Huang, tied to an affair with Megaspeed executive Alice Huang. Internal documents indicate that the executive leveraged her obscure Singaporean company as a covert conduit to funnel restricted American AI chips directly into China, prompting intensive spy warnings and high-level scrutiny.",
+        "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
     },
     {
-        "category": "Regulatory & Child Safety",
-        "title": "Snapchat Agrees to $350 Million Settlement Over Teen Addiction",
-        "summary": "Snapchat has reached a massive $350 million settlement with 39 US states and territories regarding child safety and social media addiction claims. As part of the agreement, the company will implement a strict 90-minute daily time limit for teenage users, nighttime usage restrictions, and sweeping new controls over its algorithmic content feed to fend off further legal actions.",
+        "category": "AI Ethics & Competition",
+        "title": "SpaceX Engineers Caught Copying Anthropic AI Models for Grok",
+        "summary": "Engineers working under Elon Musk at SpaceX covertly utilized Anthropic\u2019s proprietary artificial intelligence models to train their own Grok chatbot. After Anthropic detected the unauthorized usage and gathered sufficient evidence of the intellectual property breach, they promptly cut off SpaceX's access to their systems.",
+        "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+        "category": "Child Safety",
+        "title": "Snapchat Agrees to $350 Million Settlement and Strict Teen Time Limits",
+        "summary": "Snapchat has reached a massive child safety settlement with 39 states and territories, agreeing to pay $350 million. As part of the agreement to combat social media addiction, the platform will implement a 90-minute daily time limit for teens, nighttime usage restrictions, and enhanced administrative controls over its algorithmic feed.",
         "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
     },
     {
-        "category": "Prediction Markets",
-        "title": "White House Bans Prediction Market Wagers on War and Death",
-        "summary": "President Trump signed legislation expanding federal restrictions on contracts offered by Commodity Futures Trading Commission-registered prediction markets like Kalshi and Polymarket. The new law explicitly bans gambling contracts involving war, death, and terrorism. The move follows escalating investigations into fair access disparities and public interest violations on these burgeoning financial platforms.",
+        "category": "Global Markets",
+        "title": "Silicon Valley Raves Over China's Low-Cost DeepSeek AI",
+        "summary": "The broader tech sector is buzzing over DeepSeek, a Chinese upstart that has successfully trained high-performing artificial intelligence models at a remarkably low cost. Despite operating without access to the most advanced hardware chips, Silicon Valley executives are calling the models astonishingly impressive.",
+        "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33"
+    },
+    {
+        "category": "Regulatory Policy",
+        "title": "White House Signs Ban on Prediction Market Wagers Involving War and Death",
+        "summary": "The White House has officially signed new legislation expanding restrictions on contracts offered by Commodity Futures Trading Commission-registered prediction markets such as Kalshi and Polymarket. The new law prevents platforms from hosting speculative wagers on events related to war, death, and activities deemed contrary to the public interest.",
         "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
     },
     {
-        "category": "Robotics & Automation",
-        "title": "XPeng CEO Predicts Humanoid Robots Will Surpass Car Profits",
-        "summary": "XPeng founder and executive He Xiaopeng told tech media that he expects the company\u2019s humanoid robotics business to generate higher profit margins than its traditional automotive operations within three to four years. The bold projection signals a growing strategic pivot among Asian automakers toward general-purpose humanoid hardware as an industrial revenue driver.",
-        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-be-profitable-than-its-cars/"
+        "category": "Venture Capital",
+        "title": "AI Ignites Investor Frenzy with Nearly 190 New Unicorns in 2026",
+        "summary": "Fueled by unrelenting excitement around artificial intelligence, the venture capital landscape experienced a massive resurgence throughout the year. The investor frenzy minted nearly 190 new unicorn startups, with fresh companies achieving billion-dollar-plus valuations on a monthly basis.",
+        "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
     },
     {
-        "category": "Biotech & Venture Capital",
-        "title": "Reid Hoffman Launches Manas AI for Cancer Research",
-        "summary": "LinkedIn co-founder Reid Hoffman has successfully raised $24.6 million to launch Manas AI, a new artificial intelligence startup focused on cancer research. Hoffman is partnering with Siddhartha Mukherjee, author of 'The Emperor of All Maladies,' to leverage machine learning models for advanced drug discovery and oncology breakthroughs.",
+        "category": "Energy Infrastructure",
+        "title": "Meta's Louisiana Data Center Strains Local Energy Grids",
+        "summary": "Meta\u2019s expansive new AI data center project in rural Louisiana faced heavy scrutiny over its astronomical energy footprint. Originally projected to consume triple the annual electricity usage of New Orleans, local utility Entergy planned to construct three dedicated gas plants to fulfill the massive $27 billion facility's power demands.",
+        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+        "category": "Biotech & Health",
+        "title": "Reid Hoffman and Siddhartha Mukherjee Launch Manas AI",
+        "summary": "LinkedIn co-founder Reid Hoffman has successfully raised $24.6 million to fund Manas AI. Partnering with Siddhartha Mukherjee, author of 'The Emperor of All Maladies,' the newly minted startup will apply artificial intelligence to accelerate critical medical drug discovery and cancer research.",
         "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023"
     },
     {
-        "category": "Geopolitics & Energy",
-        "title": "US Strikes on Cuba Threaten Global LNG Shipping Lanes",
-        "summary": "Recent military strikes by the Trump administration on Cuban military installations have immediately jeopardized critical maritime shipping lanes. Because the United States is the world's largest exporter of liquefied natural gas (LNG), nearly all Gulf Coast cargo vessels must pass near Cuba, raising severe concerns over potential spikes in global energy shipping costs and regional maritime security.",
-        "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+        "category": "Legal Battles",
+        "title": "Elizabeth Holmes Fights to Overturn Conviction Entering 2027",
+        "summary": "Theranos founder Elizabeth Holmes is pressing forward with legal maneuvers to overturn her fraud conviction, arguing in a San Jose federal court hearing that prosecutors improperly withheld crucial exculpatory evidence. She heads into the new year awaiting a judicial decision on whether her sentence will be vacated.",
+        "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html"
     },
     {
-        "category": "Cloud & International Trade",
-        "title": "Canada Reviews Amazon Contracts After Quebec Warehouse Closures",
-        "summary": "The Canadian government has officially warned Amazon.com that it is reviewing all public sector cloud-computing contracts following the company's sudden decision to shut down warehouses in Quebec. The closures resulted in the immediate layoff of 1,700 workers, prompting immediate political retaliation and contract reassessments by federal authorities.",
+        "category": "Green Tech",
+        "title": "Fusion and Geothermal Startups Poised to Reshape Energy Grids",
+        "summary": "Driven by rapid advancements enabled by artificial intelligence, a new generation of fusion power startups is promising cheaper and faster paths toward commercial power plants. Simultaneously, geothermal energy infrastructure made significant strides, setting the stage for a transformative impact on utility grids.",
+        "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    },
+    {
+        "category": "Cloud Computing",
+        "title": "Canada Reviews Amazon Contracts Following Quebec Cloud Layoffs",
+        "summary": "The Canadian government has issued formal warnings to Amazon.com, initiating a comprehensive review of its public business contracts. The friction follows Amazon's sudden decision to shut down warehouse facilities in Quebec, resulting in the abrupt layoff of 1,700 regional workers.",
         "link": "https://www.wsj.com/articles/canada-to-review-amazon-contracts-after-quebec-layoffs-d458ea66"
     },
     {
-        "category": "Environmental Policy",
-        "title": "EPA Delays Shuttering of Public Online Research Archive",
-        "summary": "After facing intense opposition from dozens of scientific, environmental, and public health groups, the Environmental Protection Agency (EPA) reversed its plans to shutter its searchable web archive on December 31st. The agency confirmed that the massive repository containing tens of thousands of historical government records will remain online for the foreseeable future.",
-        "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
-    },
-    {
-        "category": "Congressional Oversight",
-        "title": "Tech Titans Summoned for February AI Safety Hearings",
-        "summary": "Congressional leaders in the newly Democratic-led House have scheduled major hearings for February to grill top technology executives over artificial intelligence safety. Industry leaders including Elon Musk, Sam Altman, and Mark Zuckerberg are expected to testify as mounting anxiety regarding unchecked AI deployment and societal risks forces lawmakers to consider sweeping federal oversight.",
-        "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
-    },
-    {
-        "category": "Venture Capital & Hardware",
-        "title": "Future Ventures Secures Big Returns on SpaceX, Eyes Atomic Chips",
-        "summary": "Venture capitalists Steve Jurvetson and Maryanna Saenko have generated massive financial returns for Future Ventures investors, largely driven by early stakes in SpaceX. Rather than aggressively scaling their fund size despite surging investor demand, the partners are keeping their vehicle compact to back high-risk, high-reward bets such as atomic-scale semiconductor manufacturing and a universal flu vaccine.",
-        "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
-    },
-    {
         "category": "Future of Work",
-        "title": "Pioneering Job Titles: The Rise of Neural Implant Trainers",
-        "summary": "Breakthrough medical interventions are giving rise to completely unprecedented career specializations, such as the neural implant trainer. Following clinical trials where microelectrode arrays were implanted into the speech motor cortex of patients with severe neurodegenerative impairments, specialized trainers must conduct dozens of meticulous data sessions to help patients retrain speech patterns via brain-computer interfaces.",
+        "title": "Neural Implant Trainers Emerge as Specialized Professions",
+        "summary": "Pioneering medical interventions are creating entirely new career fields, highlighted by the role of neural implant trainers. Specialists work directly with patients suffering from severe motor and speech impairments, conducting tens of digital recording sessions to help calibrate microelectrode arrays implanted in the human brain.",
         "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
     },
     {
-        "category": "Climate Tech & Energy",
-        "title": "Geothermal Energy Set to Transform Power Grids in 2027",
-        "summary": "Following major technical and exploratory strides over the past year, geothermal power is positioned to begin aggressively reshaping utility-scale energy grids in 2027. Advanced drilling techniques and private investments have driven down costs, making reliable baseload geothermal an increasingly viable option for powering massive data center expansions.",
-        "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+        "category": "Hardware Ecosystem",
+        "title": "Nvidia Faces Tumultuous 2027 Amid Neocloud Financing Pressures",
+        "summary": "Neoclouds\u2014specialized providers that purchase massive quantities of Nvidia hardware to rent out compute power\u2014face a turbulent market outlook. Having expanded rapidly with direct financial backing from Nvidia, these ecosystem partners now encounter complex financial horizons as the chipmaker shifts its investment strategies.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
     },
     {
-        "category": "Climate & Geointelligence",
-        "title": "NASA Climate Tech Program Doubles as Advanced Spy Infrastructure",
-        "summary": "A NASA climate change research program centered on quantum gradiometers is thriving under the Trump administration. While the technology allows scientists to precisely track groundwater shifts and melting polar ice sheets, federal defense analysts note that the same quantum sensors provide unprecedented capabilities for locating deeply buried underground military facilities and secret bunkers.",
-        "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/"
+        "category": "Government Oversight",
+        "title": "Congress Summons Tech CEOs for High-Stakes AI Safety Hearings",
+        "summary": "Top technology executives, including Elon Musk, Sam Altman, and Mark Zuckerberg, are scheduled to testify before the newly organized House committee. Lawmakers are preparing to grill leadership regarding artificial intelligence safety measures, growing societal anxieties, and the rapid, unchecked deployment of frontier models.",
+        "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
     },
     {
-        "category": "Hardware & Consumer Tech",
-        "title": "Google Deprecates Pixel Camera Coach Feature",
-        "summary": "Continuing a trend of quietly sunsetting hyped hardware features, Google announced it will automatically remove the AI-driven Camera Coach tool from Pixel 10 and Pixel 11 devices. Originally marketed as an advanced photographic assistant to help users compose better shots, the feature will be permanently stripped from the default Camera app via a software update.",
-        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+        "category": "Environmental Policy",
+        "title": "EPA Reverses Course to Keep Public Web Archive Online",
+        "summary": "Following heavy pushback from dozens of health organizations, environmental advocates, and scientists who rely on historical documentation, the Environmental Protection Agency has reversed its planned shutdown. The agency confirmed it will keep its searchable web archive containing tens of thousands of records active for the foreseeable future.",
+        "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
     },
     {
-        "category": "Artificial Intelligence",
-        "title": "China's DeepSeek Gains Silicon Valley Acclaim for Cheap Training",
-        "summary": "Chinese artificial intelligence upstart DeepSeek has captured intense attention across Silicon Valley by successfully training high-performing AI models at a fraction of traditional costs. Tech industry observers have praised the platform's efficiency, noting that its models achieve impressive benchmarks despite being trained without relying on the most advanced American semiconductor chips.",
-        "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33"
+        "category": "State Regulation",
+        "title": "Federal Judge Denies Big Tech Motion to Block California Law",
+        "summary": "A federal judge rejected arguments from major technology firms including Google, Meta, and TikTok, ruling their legal challenges against state restrictions unpersuasive. The decision clears the immediate path for a strict California state law to go into full legal effect.",
+        "link": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+    },
+    {
+        "category": "Clean Maritime",
+        "title": "Copenhagen Pioneers Clean Shipping Initiatives to Cut Emissions",
+        "summary": "Addressing one of its heaviest industrial pollution sectors, Denmark is actively tackling international transport emissions, which historically account for over half of the Scandinavian nation's total output. Innovations such as banana-yellow electric ferries demonstrate early-stage infrastructural shifts toward decarbonized maritime transport.",
+        "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+    },
+    {
+        "category": "Public Health Tech",
+        "title": "Far-UVC Light Emerges as Safe Solution for Indoor Air Purification",
+        "summary": "To combat airborne pathogens like influenza viruses before they spread in closed environments, researchers are advancing specialized disease-zapping ultraviolet lamps. Utilizing invisible far-UVC light beams, these indoor fixtures promise to neutralize respiratory particles safely without harming human occupants.",
+        "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
     }
 ];
